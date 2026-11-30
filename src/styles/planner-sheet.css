@@ -1,0 +1,200 @@
+.planner--light {
+  color-scheme: light;
+  --panel-solid: #fff;
+  --panel-2: #f1f6f3;
+  --panel-3: #dae8e0;
+  --line: #cbd9d0;
+  --line-2: #a7beb1;
+  --text: #142c25;
+  --muted: #38564a;
+  --dim: #52695f;
+  --green: #086345;
+  --cyan: #00677a;
+  --amber: #805100;
+  --rose: #a02c48;
+  --violet: #5b3fb0;
+  color: var(--text);
+  background: #fcfdf9;
+}
+
+.planner--light .guided-picker { background: white; border-color: var(--line); }
+.planner--light .guided-picker[open] { border-color: var(--green); }
+.planner--light .mini-chip--warn.is-on, .planner--light .tag--warn { color: var(--amber); }
+.planner--light .pill, .planner--light .link-btn:hover { color: var(--text); }
+.planner--light .segmented { border-color: var(--line); background: #fff; }
+.planner--light .segmented button { color: var(--muted); }
+.planner--light .segmented button:hover:not(:disabled) { background: var(--panel-2); color: var(--text); }
+.planner--light .segmented button.is-on { background: #d3eee1; color: #0b4a33; box-shadow: inset 0 0 0 1.5px #3f9a73; }
+.planner--light .mini-chip { border-color: var(--line-2); background: #fff; color: var(--text); }
+.planner--light .mini-chip:hover { border-color: var(--green); background: var(--panel-2); }
+.planner--light .mini-chip--warn.is-on { border-color: #b7791f; background: #fdefcf; color: #6a3f00; font-weight: 650; }
+.planner .mini-chip:focus-visible, .planner .segmented button:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.planner--light .safety, .planner--light .state-card { backdrop-filter: none; box-shadow: 0 18px 44px -30px rgba(20, 44, 37, .55); }
+.planner--light .state-card { border-color: var(--line); background: #fff; }
+.planner--light .safety { border-color: #e2a1ae; background: linear-gradient(180deg, #fff0f3, #fff 70%); }
+.planner--light .safety--crisis { border-color: #b8a5e6; background: linear-gradient(180deg, #f4efff, #fff 70%); }
+.planner--light .safety--urgent, .planner--light .safety--care { border-color: #dcb35c; background: linear-gradient(180deg, #fff6e2, #fff 70%); }
+.planner--light .safety__icon { box-shadow: none; }
+.planner--light .safety__text { color: var(--text); }
+.planner--light .safety-banner { border-color: #dcb35c; background: #fff6e2; color: #5c3a00; backdrop-filter: none; }
+.planner--light .safety-banner--info { border-color: #7fb9c8; background: #e9f6f9; color: #0d4553; }
+.planner-views { width: fit-content; max-width: 100%; flex-wrap: wrap; }
+.frequency-list, .shopping-list { min-width: 0; }
+.frequency-list h3, .shopping-list h3 { margin: 4px 0 6px; }
+.list-hint { color: var(--muted); line-height: 1.45; font-size: .85em; }
+.shopping-aisles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  align-items: start;
+  gap: 12px;
+  margin-top: 12px;
+}
+.shopping-aisle {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel-2);
+}
+.shopping-aisle h4 { margin: 0; color: var(--green); }
+.shopping-aisle { border-top: 3px solid #53a584; }
+.shopping-aisle[data-group='fruit'] { border-top-color: #e29a50; }
+.shopping-aisle[data-group='dairy'], .shopping-aisle[data-group='drinks'] { border-top-color: #67a5bc; }
+.shopping-aisle[data-group='nuts-seeds'], .shopping-aisle[data-group='pulses-grains'] { border-top-color: #b99869; }
+.shopping-aisle[data-group='non-veg'] { border-top-color: #c78789; }
+.shopping-aisle li {
+  display: flex;
+  gap: 9px;
+  align-items: baseline;
+  padding: 6px 0;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.grocery-box {
+  display: inline-block;
+  flex: none;
+  width: .9em;
+  height: .9em;
+  border: 1.4px solid currentColor;
+  border-radius: 2px;
+}
+.planner .grocery-box { display: none; }
+.shopping-aisle small, .frequency-food small { display: block; color: var(--muted); }
+.frequency-list ul { margin-top: 10px; }
+.frequency-list li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  padding: 8px 4px;
+  border-bottom: 1px solid var(--line);
+}
+.frequency-food { flex: 1 1 132px; }
+.frequency-dates { display: flex; flex: 2 1 180px; flex-wrap: wrap; gap: 5px 12px; }
+.frequency-dates label { display: inline-flex; gap: 4px; align-items: center; }
+.frequency-target { display: flex; gap: 5px; align-items: center; color: var(--muted); font-size: .85em; }
+.frequency-target select {
+  min-height: 32px;
+  border: 1px solid var(--line-2);
+  border-radius: 6px;
+  background: var(--panel-solid);
+  color: var(--text);
+}
+.planned-slot { position: relative; background: rgba(57, 178, 126, .12); }
+.variety-summary { padding: 12px; border-left: 3px solid var(--green); background: var(--panel-2); }
+.variety-summary h3 { margin-bottom: 5px; font-size: 1.05em; }
+.variety-summary p, .variety-summary small { font-size: .86em; }
+.variety-summary small, .plan-table__food small { color: var(--muted); }
+.slot-dot {
+  position: absolute;
+  top: 5px;
+  left: 6px;
+  border: 3px solid var(--green);
+  border-radius: 50%;
+}
+
+@page planner-month { size: A4 landscape; margin: 12mm; }
+
+@media print {
+  html:has(.print-sheet) { color-scheme: light; }
+  .print-sheet {
+    --paper: #fff;
+    --panel-2: #f1f6f2;
+    --wash: #dceee5;
+    --line: #abc2b6;
+    --text: #193b30;
+    --muted: #39574c;
+    --green: #086347;
+    --banner: #e4f2eb;
+    --hot: #9c4920;
+    color: var(--text);
+    background: var(--paper);
+    font: 10pt/1.35 'Segoe UI', sans-serif;
+  }
+  .print-sheet--dark {
+    --paper: #182b34;
+    --panel-2: #203a44;
+    --wash: #31525c;
+    --line: #718e96;
+    --text: #f3fbf9;
+    --muted: #d2e7e2;
+    --green: #a5eed2;
+    --banner: #244b4b;
+    --hot: #ffd2a0;
+  }
+  .print-sheet--month { page: auto; }
+  .print-calendar .print-schedule { page: planner-month; }
+  .print-schedule, .print-sheet__foods, .print-sheet__foot, .print-sheet .shopping-list, .print-sheet__safety {
+    padding: 3mm;
+    background: var(--paper);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .print-sheet__head {
+    padding: 4mm 5mm;
+    margin-bottom: 4mm;
+    border: 0;
+    border-left: 2mm solid var(--green);
+    background: var(--banner);
+  }
+  .print-sheet__head p:first-child, .print-sheet .eyebrow {
+    color: var(--green);
+    font: 700 9pt/1.3 'Segoe UI', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: .07em;
+  }
+  .print-sheet h1 { font-size: 19pt; margin: 3pt 0; }
+  .print-sheet__head p:last-child { color: var(--muted); font-size: 8.5pt; }
+  .print-sheet h2, .print-sheet h3, .print-table caption { color: var(--green); }
+  .print-table th, .print-table td { border-color: var(--line); }
+  .print-table tbody th, .print-table--month td.is-blank { background: var(--panel-2); }
+  .print-table thead th, .print-table .planned-slot { background: var(--wash); }
+  .print-table tbody th small { color: var(--muted); }
+  .print-calendar .print-sheet__head { margin-bottom: 2mm; padding: 2.5mm 4mm; }
+  .print-table--month td { height: 16mm; padding: 2pt 3pt; }
+  .print-sheet .print-box, .print-sheet .grocery-box {
+    width: 10pt;
+    height: 10pt;
+    color: #172e24;
+    border: 1pt solid #536a60;
+    background: white;
+  }
+  .print-sheet .print-box.is-on { background: #ddf1e4; }
+  .print-sheet .print-day { color: var(--green); margin-bottom: 1pt; }
+  .print-sheet .print-item { margin-top: .6pt; font-size: 8.5pt; line-height: 1.12; }
+  .print-sheet .frequency-list li { flex-wrap: nowrap; padding: 4.5pt 4pt; break-inside: avoid; }
+  .print-sheet .frequency-list li:nth-child(odd) { background: var(--panel-2); }
+  .print-sheet .frequency-food { flex: 0 0 36%; }
+  .print-sheet .frequency-food small { display: inline; margin-left: 4pt; font-size: 8pt; }
+  .print-sheet .frequency-dates { gap: 3pt 9pt; }
+  .print-sheet__check { color: var(--hot); }
+  .print-sheet__safety { border: 1pt solid var(--hot); }
+  .print-sheet__foot { border-color: var(--line); color: var(--muted); }
+  .print-sheet .shopping-list { break-before: page; }
+  .print-sheet .shopping-list h3 { font-size: 18pt; }
+  .print-sheet .shopping-list .plan-note { color: var(--text); font-size: 9pt; }
+  .print-sheet .shopping-aisles { display: block; columns: 2; column-gap: 5mm; }
+  .print-sheet .shopping-aisle { break-inside: avoid; margin: 0 0 3mm; border-radius: 2mm; padding: 3mm; }
+  .print-sheet .shopping-aisle li { padding: 3pt 0; break-inside: avoid; }
+  .print-sheet .shopping-aisle small { font-size: 9pt; }
+  .print-sheet .shopping-aisle h4 { border-bottom: 1pt solid var(--line); padding-bottom: 3pt; }
+}

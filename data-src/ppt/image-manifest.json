@@ -1,0 +1,1762 @@
+{
+ "almonds": {
+  "media": "image168.jpg",
+  "slide": 123,
+  "color": "#ca723f",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "walnuts": {
+  "media": "image176.jpg",
+  "slide": 124,
+  "color": "#c87d41",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "cashews": {
+  "media": "image177.jpg",
+  "slide": 125,
+  "color": "#be894b",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "pistachios": {
+  "media": "image178.jpg",
+  "slide": 126,
+  "color": "#bf984a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "peanuts": {
+  "media": "image179.jpg",
+  "slide": 127,
+  "color": "#c25e47",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "chilgoza": {
+  "media": "image180.jpg",
+  "slide": 128,
+  "color": "#bc814e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "dry-coconut": {
+  "media": "image181.jpg",
+  "slide": 129,
+  "color": "#bc804e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "dates": {
+  "media": "image182.jpg",
+  "slide": 130,
+  "color": "#bd6e4c",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "raisins": {
+  "media": "image183.jpg",
+  "slide": 131,
+  "color": "#ce853b",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "dried-figs": {
+  "media": "image184.jpg",
+  "slide": 132,
+  "color": "#c17748",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "dried-apricots": {
+  "media": "image185.jpg",
+  "slide": 133,
+  "color": "#dc6f2d",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "prunes": {
+  "media": "image186.jpg",
+  "slide": 134,
+  "color": "#bc7b4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "mango": {
+  "media": "image169.jpg",
+  "slide": 136,
+  "color": "#f28d18",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "banana": {
+  "media": "image145.jpg",
+  "slide": 137,
+  "color": "#d89431",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "papaya": {
+  "media": "image188.jpg",
+  "slide": 138,
+  "color": "#e36626",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "guava": {
+  "media": "image147.jpg",
+  "slide": 139,
+  "color": "#bc8d4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "amla": {
+  "media": "image189.jpg",
+  "slide": 140,
+  "color": "#cacd3c",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "orange": {
+  "media": "image190.jpg",
+  "slide": 141,
+  "color": "#e98120",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "mosambi": {
+  "media": "image191.jpg",
+  "slide": 142,
+  "color": "#d8b431",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "lemon": {
+  "media": "image150.jpg",
+  "slide": 143,
+  "color": "#d7a133",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "apple": {
+  "media": "image192.jpg",
+  "slide": 144,
+  "color": "#c96940",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "pomegranate": {
+  "media": "image193.jpg",
+  "slide": 145,
+  "color": "#c74642",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "grapes": {
+  "media": "image194.jpg",
+  "slide": 146,
+  "color": "#d6d133",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "watermelon": {
+  "media": "image195.jpg",
+  "slide": 147,
+  "color": "#cf483a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "muskmelon": {
+  "media": "image196.jpg",
+  "slide": 148,
+  "color": "#de822b",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "pineapple": {
+  "media": "image197.jpg",
+  "slide": 149,
+  "color": "#d69d33",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "jamun": {
+  "media": "image198.jpg",
+  "slide": 150,
+  "color": "#bc534e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "chikoo": {
+  "media": "image199.jpg",
+  "slide": 151,
+  "color": "#be7d4b",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "custard-apple": {
+  "media": "image200.jpg",
+  "slide": 152,
+  "color": "#bc994e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "jackfruit": {
+  "media": "image201.jpg",
+  "slide": 153,
+  "color": "#dd942d",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "litchi": {
+  "media": "image202.jpg",
+  "slide": 154,
+  "color": "#bc5e4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "kiwi": {
+  "media": "image203.jpg",
+  "slide": 155,
+  "color": "#c7af42",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "strawberry": {
+  "media": "image204.jpg",
+  "slide": 156,
+  "color": "#d0573a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "pear": {
+  "media": "image205.jpg",
+  "slide": 157,
+  "color": "#c9ab40",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "spinach": {
+  "media": "image153.jpg",
+  "slide": 159,
+  "color": "#98c346",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "methi-leaves": {
+  "media": "image146.jpg",
+  "slide": 160,
+  "color": "#aac346",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "moringa": {
+  "media": "image207.jpg",
+  "slide": 161,
+  "color": "#8cc149",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "amaranth-leaves": {
+  "media": "image208.jpg",
+  "slide": 162,
+  "color": "#bcb24e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "curry-leaves": {
+  "media": "image209.jpg",
+  "slide": 163,
+  "color": "#98c148",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "carrot": {
+  "media": "image210.jpg",
+  "slide": 164,
+  "color": "#e46d25",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "beetroot": {
+  "media": "image211.jpg",
+  "slide": 165,
+  "color": "#bc4e59",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "tomato": {
+  "media": "image212.jpg",
+  "slide": 166,
+  "color": "#e43f25",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "onion": {
+  "media": "image213.jpg",
+  "slide": 167,
+  "color": "#bc514e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "garlic": {
+  "media": "image214.jpg",
+  "slide": 168,
+  "color": "#bc7e4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "ginger": {
+  "media": "image215.jpg",
+  "slide": 169,
+  "color": "#bf894a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "sweet-potato": {
+  "media": "image216.jpg",
+  "slide": 170,
+  "color": "#d37436",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "bottle-gourd": {
+  "media": "image217.jpg",
+  "slide": 171,
+  "color": "#b7bc4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "bitter-gourd": {
+  "media": "image218.jpg",
+  "slide": 172,
+  "color": "#b7bc4d",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "okra": {
+  "media": "image219.jpg",
+  "slide": 173,
+  "color": "#b6bf4a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "brinjal": {
+  "media": "image220.jpg",
+  "slide": 174,
+  "color": "#bc944e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "broccoli": {
+  "media": "image221.jpg",
+  "slide": 175,
+  "color": "#b3c445",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "cauliflower": {
+  "media": "image222.jpg",
+  "slide": 176,
+  "color": "#bcaf4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "cabbage": {
+  "media": "image223.jpg",
+  "slide": 177,
+  "color": "#b7bc4d",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "pumpkin": {
+  "media": "image224.jpg",
+  "slide": 178,
+  "color": "#ec811e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "green-peas": {
+  "media": "image225.jpg",
+  "slide": 179,
+  "color": "#b4cf3a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "french-beans": {
+  "media": "image226.jpg",
+  "slide": 180,
+  "color": "#b7bc4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "cucumber": {
+  "media": "image227.jpg",
+  "slide": 181,
+  "color": "#a6bc4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "capsicum": {
+  "media": "image228.jpg",
+  "slide": 182,
+  "color": "#de902b",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "mushroom": {
+  "media": "image152.jpg",
+  "slide": 183,
+  "color": "#bc804e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "gongura": {
+  "media": "image229.jpg",
+  "slide": 184,
+  "color": "#babe4b",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "sarson": {
+  "media": "image230.jpg",
+  "slide": 185,
+  "color": "#b2bf4a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "bathua": {
+  "media": "image231.jpg",
+  "slide": 186,
+  "color": "#a9bc4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "arbi-leaves": {
+  "media": "image232.jpg",
+  "slide": 187,
+  "color": "#9bbc4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "bamboo-shoot": {
+  "media": "image233.jpg",
+  "slide": 188,
+  "color": "#be904b",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "raw-jackfruit": {
+  "media": "image234.jpg",
+  "slide": 189,
+  "color": "#bd8f4d",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "lotus-stem": {
+  "media": "image235.jpg",
+  "slide": 190,
+  "color": "#bf854a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "moong-dal": {
+  "media": "image170.jpg",
+  "slide": 192,
+  "color": "#cb943e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "masoor-dal": {
+  "media": "image237.jpg",
+  "slide": 193,
+  "color": "#d16f38",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "toor-dal": {
+  "media": "image238.jpg",
+  "slide": 194,
+  "color": "#cd903c",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "urad-dal": {
+  "media": "image239.jpg",
+  "slide": 195,
+  "color": "#bc844e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "kabuli-chana": {
+  "media": "image240.jpg",
+  "slide": 196,
+  "color": "#bc824e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "kala-chana": {
+  "media": "image241.jpg",
+  "slide": 197,
+  "color": "#bc6d4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "rajma": {
+  "media": "image242.jpg",
+  "slide": 198,
+  "color": "#c87041",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "lobia": {
+  "media": "image243.jpg",
+  "slide": 199,
+  "color": "#bf884a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "soybean": {
+  "media": "image244.jpg",
+  "slide": 200,
+  "color": "#c48745",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "sattu": {
+  "media": "image245.jpg",
+  "slide": 201,
+  "color": "#bc844e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "ragi": {
+  "media": "image171.jpg",
+  "slide": 203,
+  "color": "#bc724e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "jowar": {
+  "media": "image247.jpg",
+  "slide": 204,
+  "color": "#bc854e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "bajra": {
+  "media": "image248.jpg",
+  "slide": 205,
+  "color": "#bc8c4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "foxtail-millet": {
+  "media": "image249.jpg",
+  "slide": 206,
+  "color": "#bc944e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "white-rice": {
+  "media": "image250.jpg",
+  "slide": 207,
+  "color": "#bc834e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "brown-rice": {
+  "media": "image251.jpg",
+  "slide": 208,
+  "color": "#bc864e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "whole-wheat-atta": {
+  "media": "image144.jpg",
+  "slide": 209,
+  "color": "#bc854e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "oats": {
+  "media": "image252.jpg",
+  "slide": 210,
+  "color": "#bc894e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "barley": {
+  "media": "image253.jpg",
+  "slide": 211,
+  "color": "#bc844e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "poha": {
+  "media": "image254.jpg",
+  "slide": 212,
+  "color": "#dea92b",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "kodo-millet": {
+  "media": "image255.jpg",
+  "slide": 213,
+  "color": "#bc854e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "little-millet": {
+  "media": "image256.jpg",
+  "slide": 214,
+  "color": "#bc834e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "barnyard-millet": {
+  "media": "image257.jpg",
+  "slide": 215,
+  "color": "#bc894e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "milk": {
+  "media": "image172.jpg",
+  "slide": 217,
+  "color": "#bc8b4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "curd": {
+  "media": "image259.jpg",
+  "slide": 218,
+  "color": "#bc784e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "paneer": {
+  "media": "image260.jpg",
+  "slide": 219,
+  "color": "#bcb04e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "ghee": {
+  "media": "image154.jpg",
+  "slide": 220,
+  "color": "#d19938",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "buttermilk": {
+  "media": "image261.jpg",
+  "slide": 221,
+  "color": "#b4bc4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "egg": {
+  "media": "image149.jpg",
+  "slide": 223,
+  "color": "#d58134",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "chicken": {
+  "media": "image263.jpg",
+  "slide": 224,
+  "color": "#bc774e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "rohu": {
+  "media": "image148.jpg",
+  "slide": 225,
+  "color": "#bc734e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "mackerel": {
+  "media": "image264.jpg",
+  "slide": 226,
+  "color": "#bcaf4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "mutton": {
+  "media": "image265.jpg",
+  "slide": 227,
+  "color": "#bc614e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "prawns": {
+  "media": "image266.jpg",
+  "slide": 228,
+  "color": "#bc7d4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "hilsa": {
+  "media": "image267.jpg",
+  "slide": 229,
+  "color": "#d79f32",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "indian-mackerel": {
+  "media": "image268.jpg",
+  "slide": 230,
+  "color": "#c47a45",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "sardine": {
+  "media": "image269.jpg",
+  "slide": 231,
+  "color": "#bc774e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "pomfret": {
+  "media": "image270.jpg",
+  "slide": 232,
+  "color": "#bc794e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "surmai": {
+  "media": "image271.jpg",
+  "slide": 233,
+  "color": "#d17038",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "crab": {
+  "media": "image272.jpg",
+  "slide": 234,
+  "color": "#d76832",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "clams": {
+  "media": "image273.jpg",
+  "slide": 235,
+  "color": "#c77e42",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "turmeric": {
+  "media": "image275.jpeg",
+  "slide": 237,
+  "color": "#e37f26",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "cinnamon": {
+  "media": "image276.jpg",
+  "slide": 238,
+  "color": "#c07649",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "cardamom": {
+  "media": "image277.jpg",
+  "slide": 239,
+  "color": "#bca44e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "black-pepper": {
+  "media": "image278.jpg",
+  "slide": 240,
+  "color": "#bc7f4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "hing": {
+  "media": "image279.jpg",
+  "slide": 241,
+  "color": "#bc814e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "clove": {
+  "media": "image280.jpg",
+  "slide": 242,
+  "color": "#bc724e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "red-chilli": {
+  "media": "image281.jpg",
+  "slide": 243,
+  "color": "#d24d37",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "coriander": {
+  "media": "image282.jpg",
+  "slide": 244,
+  "color": "#beb04c",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "mustard-seeds": {
+  "media": "image283.jpg",
+  "slide": 245,
+  "color": "#bc7e4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "mint": {
+  "media": "image284.jpg",
+  "slide": 246,
+  "color": "#bac544",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "tulsi": {
+  "media": "image285.jpg",
+  "slide": 247,
+  "color": "#b5ca3f",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "mustard-oil": {
+  "media": "image174.jpg",
+  "slide": 249,
+  "color": "#e0b329",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "groundnut-oil": {
+  "media": "image287.jpg",
+  "slide": 250,
+  "color": "#de912c",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "coconut-oil": {
+  "media": "image288.jpg",
+  "slide": 251,
+  "color": "#bc854e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "sesame-oil": {
+  "media": "image289.jpg",
+  "slide": 252,
+  "color": "#cd933c",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "rice-bran-oil": {
+  "media": "image290.jpg",
+  "slide": 253,
+  "color": "#cf943a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "flaxseed": {
+  "media": "image151.jpeg",
+  "slide": 255,
+  "color": "#d37336",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "chia-seeds": {
+  "media": "image292.jpeg",
+  "slide": 256,
+  "color": "#bc844e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "pumpkin-seeds": {
+  "media": "image293.jpeg",
+  "slide": 257,
+  "color": "#bcac4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "sunflower-seeds": {
+  "media": "image294.jpeg",
+  "slide": 258,
+  "color": "#bc834e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "sesame-seeds": {
+  "media": "image295.jpeg",
+  "slide": 259,
+  "color": "#bc884e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "sabja-seeds": {
+  "media": "image296.jpeg",
+  "slide": 260,
+  "color": "#99bc4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "melon-seeds": {
+  "media": "image297.jpeg",
+  "slide": 261,
+  "color": "#bc844e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "hemp-hearts": {
+  "media": "image298.jpeg",
+  "slide": 262,
+  "color": "#bc9b4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "poppy-seeds": {
+  "media": "image299.jpeg",
+  "slide": 263,
+  "color": "#bc814e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "ajwain": {
+  "media": "image300.jpeg",
+  "slide": 264,
+  "color": "#bc834e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "fenugreek-seeds": {
+  "media": "image301.jpeg",
+  "slide": 265,
+  "color": "#cf8f3a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "kalonji": {
+  "media": "image302.jpeg",
+  "slide": 266,
+  "color": "#b4bc4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "cumin": {
+  "media": "image303.jpeg",
+  "slide": 267,
+  "color": "#bc814e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "fennel-seeds": {
+  "media": "image304.jpeg",
+  "slide": 268,
+  "color": "#bcb04e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "dill-seeds": {
+  "media": "image305.jpeg",
+  "slide": 269,
+  "color": "#bc904d",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "makhana": {
+  "media": "image306.jpeg",
+  "slide": 270,
+  "color": "#cf873a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "quinoa": {
+  "media": "image307.jpeg",
+  "slide": 271,
+  "color": "#bc894e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "water": {
+  "media": "image26.jpeg",
+  "slide": 3,
+  "color": "#bc8a4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "coconut-water": {
+  "media": "image73.jpeg",
+  "slide": 13,
+  "color": "#c0ad49",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "nimbu-pani": {
+  "media": "image77.jpeg",
+  "slide": 13,
+  "color": "#e1ba29",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "haldi-doodh": {
+  "media": "image106.jpeg",
+  "slide": 31,
+  "color": "#d59235",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "tulsi-tea": {
+  "media": "image141.jpeg",
+  "slide": 63,
+  "color": "#cdac3c",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "green-tea": {
+  "media": "image118.jpeg",
+  "slide": 36,
+  "color": "#bfc544",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "black-coffee": {
+  "media": "image114.jpeg",
+  "slide": 34,
+  "color": "#c17d48",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "clear-soup": {
+  "media": "image131.jpeg",
+  "slide": 60,
+  "color": "#cf9f3a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "kachumber-salad": {
+  "media": "image130.jpeg",
+  "slide": 60,
+  "color": "#c98741",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "idli-dosa": {
+  "media": "image41.jpeg",
+  "slide": 6,
+  "color": "#c89241",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "moong-sprouts": {
+  "media": "image56.jpeg",
+  "slide": 8,
+  "color": "#c59044",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "jaggery": {
+  "media": "image99.jpeg",
+  "slide": 24,
+  "color": "#cf7e3a",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "dark-chocolate": {
+  "media": "image102.jpeg",
+  "slide": 25,
+  "color": "#bc724e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "potato": {
+  "media": "image103.jpeg",
+  "slide": 26,
+  "color": "#c19549",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "coconut": {
+  "media": "image63.jpeg",
+  "slide": 10,
+  "color": "#bc864e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "ors": {
+  "media": "generated",
+  "slide": null,
+  "color": "#30aed9",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "sugar": {
+  "media": "image116.jpeg",
+  "slide": 34,
+  "color": "#bc734e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "mithai": {
+  "media": "image132.jpeg",
+  "slide": 61,
+  "color": "#de6f2b",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "packaged-juice": {
+  "media": "image136.jpeg",
+  "slide": 61,
+  "color": "#e89121",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "maida-biscuits": {
+  "media": "image134.jpeg",
+  "slide": 61,
+  "color": "#c57e44",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "soft-drinks": {
+  "media": "image48.jpeg",
+  "slide": 6,
+  "color": "#bc884e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "achar-papad": {
+  "media": "image137.jpeg",
+  "slide": 61,
+  "color": "#d57b35",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "chips-namkeen": {
+  "media": "image135.jpeg",
+  "slide": 61,
+  "color": "#d18b38",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "extra-salt": {
+  "media": "image35.jpeg",
+  "slide": 4,
+  "color": "#bc794e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "processed-cheese": {
+  "media": "image139.jpeg",
+  "slide": 62,
+  "color": "#c48f45",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "alcohol": {
+  "media": "image115.jpeg",
+  "slide": 34,
+  "color": "#cb803e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "fried-food": {
+  "media": "image133.jpeg",
+  "slide": 61,
+  "color": "#d38137",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "butter": {
+  "media": "image140.jpeg",
+  "slide": 62,
+  "color": "#bc764e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "red-meat": {
+  "media": "image138.jpeg",
+  "slide": 61,
+  "color": "#bc6d4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "organ-meat": {
+  "media": "image88.jpeg",
+  "slide": 18,
+  "color": "#cc7c3d",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "shellfish-purines": {
+  "media": "image68.jpeg",
+  "slide": 11,
+  "color": "#d27e38",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "excess-caffeine": {
+  "media": "image114.jpeg",
+  "slide": 34,
+  "color": "#c17d48",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "tea-with-meals": {
+  "media": "image113.jpeg",
+  "slide": 34,
+  "color": "#cc6c3d",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "milk-with-iron-meal": {
+  "media": "image43.jpeg",
+  "slide": 6,
+  "color": "#bca14e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "skipped-meals": {
+  "media": "image163.jpeg",
+  "slide": 84,
+  "color": "#bca34e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ },
+ "raw-cabbage-family": {
+  "media": "image94.jpeg",
+  "slide": 21,
+  "color": "#b3bc4e",
+  "sizes": [
+   192,
+   384,
+   768
+  ]
+ }
+}

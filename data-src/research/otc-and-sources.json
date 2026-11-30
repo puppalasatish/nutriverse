@@ -1,0 +1,1253 @@
+{
+  "generatedAt": "2026-11-29",
+  "medicines": [
+    {
+      "id": "dolo-650",
+      "access": "otc",
+      "brand": "Dolo 650",
+      "otherBrands": ["Crocin 650", "Calpol 650"],
+      "form": "tablet",
+      "category": "pain-fever",
+      "activeIngredients": [{"name": "Paracetamol", "strength": "650 mg"}],
+      "commonlyUsedFor": ["fever", "mild to moderate pain such as headache, body ache, toothache"],
+      "relatedConcernIds": ["headache", "fever-recovery", "body-pain", "period-cramps"],
+      "keyCautions": [
+        "Contains paracetamol - do not take with any other paracetamol-containing product (many fever, pain, headache and cold/flu tablets and syrups contain it, e.g. Crocin, Calpol, Sinarest, Vicks Action 500, Saridon, Combiflam, Coldact Plus).",
+        "Follow your exact pack or prescription. A lower dose may be needed if you weigh under 50 kg or have other risk factors; ask a pharmacist or doctor rather than using a general maximum.",
+        "Do not use for more than 3 days for pain or fever unless a doctor advises (NHS).",
+        "Taking too much can seriously damage the liver - get urgent medical advice if too much is taken, even if you feel well.",
+        "Stop and get medical help for allergic reaction signs (swelling of face/throat, breathing trouble, rash) or yellowing of skin/eyes."
+      ],
+      "avoidIf": ["Previous allergic reaction to paracetamol", "Liver or kidney disease, heavy or binge drinking, or alcohol dependence - ask a doctor first (NHS)", "Already taking another paracetamol-containing product"],
+      "drowsy": false,
+      "kidsNote": "650 mg is an adult-strength tablet. Children need a paracetamol product and dose chosen for their age/weight - ask a doctor or pharmacist (NHS has separate paracetamol-for-children guidance).",
+      "pregnancyNote": "NHS says paracetamol is usually the best painkiller in pregnancy and breastfeeding, but still check with a doctor or pharmacist first.",
+      "prescriptionNote": "Listed as an over-the-counter product on Tata 1mg; regulations vary - follow the pack label.",
+      "verificationNote": "Source spot-check on 2026-11-30: Tata 1mg lists Dolo 650 as paracetamol 650 mg and over-the-counter. NHS warns against taking it with other paracetamol products and notes that people under 50 kg may need a lower dose.",
+      "sources": [
+        {"title": "Tata 1mg: Dolo 650 Tablet", "url": "https://www.1mg.com/drugs/dolo-650-tablet-74467", "publisher": "1mg"},
+        {"title": "NHS: Paracetamol for adults", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/", "publisher": "NHS"},
+        {"title": "NHS: Paracetamol for children (Calpol)", "url": "https://www.nhs.uk/medicines/paracetamol-for-children/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "crocin",
+      "access": "otc",
+      "brand": "Crocin (Crocin 650 Advance / Crocin Advance 500)",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "pain-fever",
+      "activeIngredients": [{"name": "Paracetamol", "strength": "650 mg (Crocin 650 / 650 Advance) or 500 mg (Crocin Advance 500)"}],
+      "commonlyUsedFor": ["fever", "mild to moderate pain such as headache, body ache, toothache"],
+      "relatedConcernIds": ["headache", "fever-recovery", "body-pain", "period-cramps"],
+      "keyCautions": [
+        "Contains paracetamol - do not take with any other paracetamol-containing product (e.g. Dolo, Calpol, Sinarest, Vicks Action 500, Saridon, Combiflam, many cold/flu remedies).",
+        "Not the same as Crocin Pain Relief, which adds caffeine 50 mg to paracetamol 650 mg - check the pack.",
+        "Follow your exact pack or prescription. Ask a pharmacist or doctor about your personal maximum, particularly if you weigh under 50 kg or have liver or kidney problems.",
+        "Do not use for more than 3 days for pain or fever unless a doctor advises (NHS).",
+        "Taking too much can seriously damage the liver - get urgent medical advice if too much is taken.",
+        "Check which strength (500 mg or 650 mg) you have; the number of tablets allowed per day differs - follow your pack."
+      ],
+      "avoidIf": ["Previous allergic reaction to paracetamol", "Liver or kidney disease, heavy or binge drinking, or alcohol dependence - ask a doctor first (NHS)", "Already taking another paracetamol-containing product"],
+      "drowsy": false,
+      "kidsNote": "Adult-strength tablets. Children need a product and dose chosen for their age/weight - ask a doctor or pharmacist.",
+      "pregnancyNote": "NHS says paracetamol is usually the best painkiller in pregnancy and breastfeeding, but still check with a doctor or pharmacist first.",
+      "prescriptionNote": "Crocin 650 / Advance 500 are listed as over-the-counter on Tata 1mg (Crocin Pain Relief is listed as prescription-required); regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Crocin 650mg Tablet", "url": "https://www.1mg.com/drugs/crocin-650mg-tablet-90532", "publisher": "1mg"},
+        {"title": "Tata 1mg: Crocin Advance 500mg Tablet", "url": "https://www.1mg.com/drugs/crocin-advance-500mg-tablet-600468", "publisher": "1mg"},
+        {"title": "Tata 1mg: Crocin Pain Relief Tablet (paracetamol + caffeine)", "url": "https://www.1mg.com/drugs/crocin-pain-relief-tablet-323789", "publisher": "1mg"},
+        {"title": "NHS: Paracetamol for adults", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "calpol",
+      "access": "otc",
+      "brand": "Calpol (500 / 650 tablets; Paediatric suspension)",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "pain-fever",
+      "activeIngredients": [{"name": "Paracetamol", "strength": "500 mg or 650 mg per tablet; paediatric suspension 120 mg/5 ml or 250 mg/5 ml"}],
+      "commonlyUsedFor": ["fever", "mild to moderate pain"],
+      "relatedConcernIds": ["headache", "fever-recovery", "body-pain"],
+      "keyCautions": [
+        "Contains paracetamol - do not take with any other paracetamol-containing product (e.g. Dolo, Crocin, Sinarest, Vicks Action 500, Saridon, Combiflam).",
+        "Follow the exact pack or prescription; dosing depends on the formulation and the person's age, weight and health.",
+        "Paediatric suspensions come in different strengths (120 mg/5 ml and 250 mg/5 ml) - check the strength on the bottle and use the measuring device supplied.",
+        "Do not use for more than 3 days for fever or pain unless a doctor advises (NHS)."
+      ],
+      "avoidIf": ["Previous allergic reaction to paracetamol", "Liver or kidney disease, heavy or binge drinking, or alcohol dependence - ask a doctor first (NHS)", "Already taking another paracetamol-containing product"],
+      "drowsy": false,
+      "kidsNote": "Calpol tablets are adult-strength. For children use only a paediatric product and the dose for the child's age/weight on the label, or as a doctor/pharmacist advises. Ask before giving to babies.",
+      "pregnancyNote": "NHS says paracetamol is usually the best painkiller in pregnancy and breastfeeding, but still check with a doctor or pharmacist first.",
+      "prescriptionNote": "Listed as over-the-counter on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Calpol 500mg Tablet", "url": "https://www.1mg.com/drugs/calpol-500mg-tablet-69656", "publisher": "1mg"},
+        {"title": "Tata 1mg: Calpol 650mg Tablet", "url": "https://www.1mg.com/drugs/calpol-650mg-tablet-74819", "publisher": "1mg"},
+        {"title": "Tata 1mg: Calpol 120mg Suspension", "url": "https://www.1mg.com/drugs/calpol-120mg-suspension-69658", "publisher": "1mg"},
+        {"title": "NHS: Paracetamol for adults", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/", "publisher": "NHS"},
+        {"title": "NHS: Paracetamol for children (Calpol)", "url": "https://www.nhs.uk/medicines/paracetamol-for-children/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "coldact-capsule",
+      "access": "prescription",
+      "brand": "New Coldact capsule (Coldact Cold, sustained release)",
+      "otherBrands": [],
+      "form": "capsule",
+      "category": "cold-flu",
+      "activeIngredients": [{"name": "Chlorpheniramine maleate", "strength": "8 mg"}, {"name": "Phenylephrine hydrochloride", "strength": "20 mg"}],
+      "commonlyUsedFor": ["runny nose, sneezing, blocked nose and watery eyes from the common cold or allergic rhinitis"],
+      "relatedConcernIds": ["cold-cough", "allergy"],
+      "keyCautions": [
+        "This product has NO paracetamol (chlorpheniramine + phenylephrine only) - but older or similarly named Coldact products (e.g. Coldact Plus, Coldact Capsule TR) do contain paracetamol, so check the composition on your pack.",
+        "Chlorpheniramine is a sedating antihistamine - may cause drowsiness; do not drive or operate machinery if affected and avoid alcohol.",
+        "Contains a decongestant (phenylephrine). NHS: do not use more than one decongestant at a time - many cough and cold medicines contain one.",
+        "Do not combine with other antihistamine or cold/allergy products unless a pharmacist confirms it is safe.",
+        "Ask a doctor first if you have high blood pressure, heart disease, glaucoma, an enlarged prostate, difficulty passing urine, epilepsy or thyroid disease."
+      ],
+      "avoidIf": ["Taking an MAOI-type antidepressant (within the last 14 days)", "Glaucoma (angle closure), difficulty passing urine or enlarged prostate", "High blood pressure or heart disease unless a doctor agrees"],
+      "drowsy": true,
+      "kidsNote": "Not for children unless a doctor or pharmacist advises. NHS: do not give children under 6 cough or cold medicines that contain chlorphenamine (chlorpheniramine) combined with other ingredients.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as prescription-required by Tata 1mg. Use only with a valid prescription; availability at a counter does not make it an OTC medicine.",
+      "verificationNote": "Source spot-check on 2026-11-30: Tata 1mg lists New Coldact as chlorpheniramine 8 mg plus phenylephrine 20 mg, prescription required. This specific formulation does not contain paracetamol; check the exact pack.",
+      "sources": [
+        {"title": "Tata 1mg: New Coldact Capsule", "url": "https://www.1mg.com/drugs/new-coldact-capsule-549249", "publisher": "1mg"},
+        {"title": "NHS: Decongestants", "url": "https://www.nhs.uk/medicines/decongestants/", "publisher": "NHS"},
+        {"title": "NHS: Who can and cannot take chlorphenamine", "url": "https://www.nhs.uk/medicines/chlorphenamine-including-piriton/who-can-and-cannot-take-chlorphenamine/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "coldact-plus",
+      "access": "prescription",
+      "brand": "Coldact Plus tablet",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "cold-flu",
+      "activeIngredients": [{"name": "Chlorpheniramine maleate", "strength": "2 mg"}, {"name": "Paracetamol", "strength": "500 mg"}, {"name": "Phenylephrine hydrochloride", "strength": "10 mg"}],
+      "commonlyUsedFor": ["cold and flu symptoms: fever, body ache, headache, runny or blocked nose"],
+      "relatedConcernIds": ["cold-cough", "fever-recovery", "headache", "allergy"],
+      "keyCautions": [
+        "Contains paracetamol - do not take with any other paracetamol-containing product (Dolo, Crocin, Calpol, Sinarest, Vicks Action 500, Combiflam etc.). Follow the exact prescription and pack.",
+        "Older Coldact Capsule TR packs had a different formula (chlorpheniramine + paracetamol + pseudoephedrine) - check the pack.",
+        "Chlorpheniramine can cause drowsiness - do not drive or operate machinery if affected; avoid alcohol.",
+        "Contains a decongestant. NHS: do not use more than one decongestant at a time.",
+        "Do not use for more than 3 days for fever or pain unless a doctor advises (NHS paracetamol guidance).",
+        "Ask a doctor first if you have liver or kidney disease, high blood pressure, heart disease, glaucoma, enlarged prostate or epilepsy."
+      ],
+      "avoidIf": ["Previous allergic reaction to paracetamol or antihistamines", "Liver disease, heavy drinking or alcohol dependence unless a doctor agrees", "Already taking another paracetamol-containing product"],
+      "drowsy": true,
+      "kidsNote": "Not for children unless a doctor or pharmacist advises the right product and dose. NHS: do not give children under 6 cough/cold medicines combining chlorphenamine with other ingredients.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as prescription-required by Tata 1mg. Use only with a valid prescription; availability at a counter does not make it an OTC medicine.",
+      "verificationNote": "A product named 'Coldact Flu Plus' could not be found on Tata 1mg; Coldact Plus (above) is the closest verified product and DOES contain paracetamol.",
+      "sources": [
+        {"title": "Tata 1mg: Coldact Plus Tablet", "url": "https://www.1mg.com/drugs/coldact-plus-tablet-1084657", "publisher": "1mg"},
+        {"title": "Tata 1mg: Coldact Capsule TR", "url": "https://www.1mg.com/drugs/coldact-capsule-tr-125267", "publisher": "1mg"},
+        {"title": "NHS: Paracetamol for adults", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/", "publisher": "NHS"},
+        {"title": "NHS: Decongestants", "url": "https://www.nhs.uk/medicines/decongestants/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "sinarest-new",
+      "access": "prescription",
+      "brand": "Sinarest New tablet",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "cold-flu",
+      "activeIngredients": [{"name": "Paracetamol", "strength": "500 mg"}, {"name": "Chlorpheniramine maleate", "strength": "2 mg"}, {"name": "Phenylephrine hydrochloride", "strength": "10 mg"}],
+      "commonlyUsedFor": ["cold and flu symptoms: fever, headache, body ache, runny or blocked nose, sneezing"],
+      "relatedConcernIds": ["cold-cough", "fever-recovery", "headache", "allergy"],
+      "keyCautions": [
+        "Contains paracetamol - do not take with any other paracetamol-containing product (Dolo, Crocin, Calpol, Vicks Action 500, Saridon, Combiflam, Coldact Plus etc.). Follow the exact prescription and pack.",
+        "Chlorpheniramine can cause drowsiness - do not drive or operate machinery if affected; avoid alcohol.",
+        "Contains a decongestant. NHS: do not use more than one decongestant at a time - many cough and cold medicines contain one.",
+        "Do not use for more than 3 days for fever or pain unless a doctor advises (NHS paracetamol guidance).",
+        "Ask a doctor first if you have liver or kidney disease, high blood pressure, heart disease, glaucoma, enlarged prostate or epilepsy."
+      ],
+      "avoidIf": ["Previous allergic reaction to paracetamol or antihistamines", "Liver disease, heavy drinking or alcohol dependence unless a doctor agrees", "Already taking another paracetamol-containing product"],
+      "drowsy": true,
+      "kidsNote": "Not for children unless a doctor or pharmacist advises the right product and dose. NHS: do not give children under 6 cough/cold medicines combining chlorphenamine with other ingredients.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as prescription-required by Tata 1mg. Use only with a valid prescription; availability at a counter does not make it an OTC medicine.",
+      "sources": [
+        {"title": "Tata 1mg: Sinarest New Tablet", "url": "https://www.1mg.com/drugs/sinarest-new-tablet-648652", "publisher": "1mg"},
+        {"title": "NHS: Paracetamol for adults", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/", "publisher": "NHS"},
+        {"title": "NHS: Decongestants", "url": "https://www.nhs.uk/medicines/decongestants/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "sinarest-af-new",
+      "access": "prescription",
+      "brand": "Sinarest AF New tablet",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "cold-flu",
+      "activeIngredients": [{"name": "Chlorpheniramine maleate", "strength": "4 mg"}, {"name": "Phenylephrine hydrochloride", "strength": "10 mg"}],
+      "commonlyUsedFor": ["runny nose, sneezing and blocked nose from cold or allergic rhinitis"],
+      "relatedConcernIds": ["cold-cough", "allergy"],
+      "keyCautions": [
+        "Composition surprise: this 'AF' version has NO paracetamol (chlorpheniramine + phenylephrine only), unlike Sinarest New which contains paracetamol - always read the composition on the pack.",
+        "Chlorpheniramine can cause drowsiness - do not drive or operate machinery if affected; avoid alcohol.",
+        "Contains a decongestant. NHS: do not use more than one decongestant at a time.",
+        "Do not combine with other antihistamine or cold/allergy products unless a pharmacist confirms it is safe.",
+        "Ask a doctor first if you have high blood pressure, heart disease, glaucoma, enlarged prostate, epilepsy or thyroid disease."
+      ],
+      "avoidIf": ["Taking an MAOI-type antidepressant (within the last 14 days)", "Glaucoma (angle closure), difficulty passing urine or enlarged prostate", "High blood pressure or heart disease unless a doctor agrees"],
+      "drowsy": true,
+      "kidsNote": "Not for children unless a doctor or pharmacist advises. NHS: do not give children under 6 cough/cold medicines combining chlorphenamine with other ingredients.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as prescription-required by Tata 1mg. Use only with a valid prescription; availability at a counter does not make it an OTC medicine.",
+      "sources": [
+        {"title": "Tata 1mg: Sinarest AF New Tablet", "url": "https://www.1mg.com/drugs/sinarest-af-new-tablet-951029", "publisher": "1mg"},
+        {"title": "NHS: Decongestants", "url": "https://www.nhs.uk/medicines/decongestants/", "publisher": "NHS"},
+        {"title": "NHS: Who can and cannot take chlorphenamine", "url": "https://www.nhs.uk/medicines/chlorphenamine-including-piriton/who-can-and-cannot-take-chlorphenamine/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "vicks-action-500-advanced",
+      "access": "prescription",
+      "brand": "Vicks Action 500 Advanced",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "cold-flu",
+      "activeIngredients": [{"name": "Paracetamol", "strength": "500 mg"}, {"name": "Caffeine", "strength": "30 mg"}, {"name": "Diphenhydramine hydrochloride", "strength": "25 mg"}, {"name": "Phenylephrine hydrochloride", "strength": "5 mg"}],
+      "commonlyUsedFor": ["cold and flu symptoms: fever, headache, body ache, blocked or runny nose"],
+      "relatedConcernIds": ["cold-cough", "fever-recovery", "headache"],
+      "keyCautions": [
+        "Contains paracetamol - do not take with any other paracetamol-containing product. Follow the exact prescription and pack.",
+        "Vicks Action 500 Extra is a different formula (paracetamol 500 mg + phenylephrine 10 mg, no antihistamine, no caffeine) - check the pack.",
+        "Contains diphenhydramine, a sedating antihistamine - causes drowsiness; do not drive or operate machinery; avoid alcohol.",
+        "Also contains caffeine (30 mg) and a decongestant - may cause restlessness, trouble sleeping or fast heartbeat; count caffeine from tea/coffee too.",
+        "NHS: do not use more than one decongestant at a time; many cough and cold medicines contain one.",
+        "Do not use for more than 3 days for fever or pain unless a doctor advises (NHS paracetamol guidance)."
+      ],
+      "avoidIf": ["Previous allergic reaction to paracetamol or antihistamines", "Liver disease, heavy drinking or alcohol dependence unless a doctor agrees", "Glaucoma, enlarged prostate, difficulty passing urine, epilepsy, high blood pressure or heart disease unless a doctor agrees"],
+      "drowsy": true,
+      "kidsNote": "Not for children unless a doctor or pharmacist advises. NHS: diphenhydramine cough/cold products can be given to children aged 6 and over only after checking with a pharmacist or doctor.",
+      "pregnancyNote": "Contains caffeine; NHS advises no more than 200 mg of caffeine a day in pregnancy (all sources). Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Vicks Action 500 Advanced is listed as prescription-required by Tata 1mg. Use only with a valid prescription. The separately listed OTC Extra variant is not interchangeable without checking its ingredients.",
+      "sources": [
+        {"title": "Tata 1mg: Vicks Action 500 Advanced Tablet", "url": "https://www.1mg.com/drugs/vicks-action-500-advanced-tablet-692323", "publisher": "1mg"},
+        {"title": "Tata 1mg: Vicks Action 500 Extra Tablet", "url": "https://www.1mg.com/otc/vicks-action-500-extra-tablet-otc255767", "publisher": "1mg"},
+        {"title": "NHS: Paracetamol for adults", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/", "publisher": "NHS"},
+        {"title": "NHS: Who can and cannot take diphenhydramine", "url": "https://www.nhs.uk/medicines/diphenhydramine/who-can-and-cannot-take-diphenhydramine/", "publisher": "NHS"},
+        {"title": "NHS: Water, drinks and hydration (caffeine in pregnancy)", "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "d-cold-total",
+      "access": "otc",
+      "brand": "D'Cold Total tablet",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "cold-flu",
+      "activeIngredients": [{"name": "Paracetamol", "strength": "500 mg"}, {"name": "Caffeine", "strength": "32 mg"}, {"name": "Phenylephrine hydrochloride", "strength": "10 mg"}],
+      "commonlyUsedFor": ["cold and flu symptoms: headache, fever, body ache, blocked nose"],
+      "relatedConcernIds": ["cold-cough", "fever-recovery", "headache"],
+      "keyCautions": [
+        "Contains paracetamol - do not take with any other paracetamol-containing product. Follow the exact pack and ask a pharmacist about suitability.",
+        "Contains caffeine (32 mg) and a decongestant - may cause restlessness, trouble sleeping or fast heartbeat; count caffeine from tea/coffee too.",
+        "NHS: do not use more than one decongestant at a time.",
+        "Do not use for more than 3 days for fever or pain unless a doctor advises (NHS paracetamol guidance).",
+        "Ask a doctor first if you have high blood pressure, heart disease, thyroid disease, liver or kidney disease."
+      ],
+      "avoidIf": ["Previous allergic reaction to paracetamol", "Liver disease, heavy drinking or alcohol dependence unless a doctor agrees", "Already taking another paracetamol-containing product"],
+      "drowsy": false,
+      "kidsNote": "Not for children unless a doctor or pharmacist advises the right product and dose.",
+      "pregnancyNote": "Contains caffeine; NHS advises no more than 200 mg of caffeine a day in pregnancy (all sources). Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as over-the-counter on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: D'Cold Total Tablet", "url": "https://www.1mg.com/drugs/d-cold-total-tablet-150377", "publisher": "1mg"},
+        {"title": "NHS: Paracetamol for adults", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/", "publisher": "NHS"},
+        {"title": "NHS: Decongestants", "url": "https://www.nhs.uk/medicines/decongestants/", "publisher": "NHS"},
+        {"title": "NHS: Water, drinks and hydration (caffeine in pregnancy)", "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "saridon",
+      "access": "otc",
+      "brand": "New Saridon",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "pain-fever",
+      "activeIngredients": [{"name": "Paracetamol", "strength": "500 mg"}, {"name": "Caffeine", "strength": "50 mg"}],
+      "commonlyUsedFor": ["headache", "mild to moderate pain"],
+      "relatedConcernIds": ["headache", "body-pain"],
+      "keyCautions": [
+        "Contains paracetamol - do not take with any other paracetamol-containing product (Dolo, Crocin, Calpol, Sinarest, Vicks Action 500, Combiflam etc.). Follow the exact pack and ask a pharmacist about suitability.",
+        "Saridon Advance is a different pack: Tata 1mg's page lists paracetamol 650 mg and its search listing also shows caffeine 50 mg - check the pack.",
+        "Contains caffeine (50 mg) - may cause restlessness or trouble sleeping; count caffeine from tea/coffee too.",
+        "NHS lists 'taking too many painkillers' as a cause of headaches - do not use painkillers on most days without medical advice.",
+        "Do not use for more than 3 days unless a doctor advises (NHS paracetamol guidance)."
+      ],
+      "avoidIf": ["Previous allergic reaction to paracetamol", "Liver or kidney disease, heavy drinking or alcohol dependence - ask a doctor first", "Sensitivity to caffeine, palpitations or trouble sleeping"],
+      "drowsy": false,
+      "kidsNote": "Not for children unless a doctor or pharmacist advises the right product and dose.",
+      "pregnancyNote": "Contains caffeine; NHS advises no more than 200 mg of caffeine a day in pregnancy (all sources). Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as over-the-counter on Tata 1mg; regulations vary - follow the pack label.",
+      "verificationNote": "Saridon Advance: 1mg's product page key-ingredient line shows only paracetamol 650 mg while its search listing shows paracetamol 650 mg + caffeine 50 mg - unresolved, read your pack.",
+      "sources": [
+        {"title": "Tata 1mg: New Saridon Tablet", "url": "https://www.1mg.com/drugs/new-saridon-tablet-for-pain-relief-provides-fast-headache-relief-123063", "publisher": "1mg"},
+        {"title": "Tata 1mg: Saridon Advance Tablet", "url": "https://www.1mg.com/otc/saridon-advance-tablet-for-5-in-1-pain-relief-otc638057", "publisher": "1mg"},
+        {"title": "NHS: Paracetamol for adults", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/", "publisher": "NHS"},
+        {"title": "NHS: Headaches", "url": "https://www.nhs.uk/symptoms/headaches/", "publisher": "NHS"},
+        {"title": "NHS: Water, drinks and hydration (caffeine in pregnancy)", "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "saridon-woman",
+      "access": "otc",
+      "brand": "Saridon Woman",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "pain-fever",
+      "activeIngredients": [{"name": "Hyoscine butylbromide", "strength": "10 mg"}, {"name": "Paracetamol", "strength": "500 mg"}],
+      "commonlyUsedFor": ["period (menstrual) cramps and abdominal pain", "headache and body ache"],
+      "relatedConcernIds": ["period-cramps", "body-pain", "headache"],
+      "keyCautions": [
+        "Contains paracetamol - do not take with any other paracetamol-containing product. Follow the exact pack and ask a pharmacist about suitability.",
+        "Contains hyoscine butylbromide (an antispasmodic) - can cause dry mouth, blurred vision or a fast heartbeat in some people.",
+        "Ask a doctor or pharmacist first if you have glaucoma, difficulty passing urine, a heart rhythm problem or severe stomach/bowel disease.",
+        "NHS: see a doctor if period pain is severe, new, or does not respond to simple measures.",
+        "Do not use for more than 3 days unless a doctor advises (NHS paracetamol guidance)."
+      ],
+      "avoidIf": ["Previous allergic reaction to paracetamol or hyoscine", "Liver or kidney disease, heavy drinking or alcohol dependence - ask a doctor first", "Glaucoma or difficulty passing urine unless a doctor agrees"],
+      "drowsy": false,
+      "kidsNote": "Not for children; ask a doctor or pharmacist.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as over-the-counter on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Saridon Woman Tablet", "url": "https://www.1mg.com/otc/saridon-woman-fast-action-against-abdominal-body-pain-and-headaches-tablet-otc990184", "publisher": "1mg"},
+        {"title": "NHS: Paracetamol for adults", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/", "publisher": "NHS"},
+        {"title": "NHS: Period pain", "url": "https://www.nhs.uk/symptoms/period-pain/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "disprin",
+      "access": "otc",
+      "brand": "Disprin Regular",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "pain-fever",
+      "activeIngredients": [{"name": "Aspirin (acetylsalicylic acid), dispersible", "strength": "325 mg"}],
+      "commonlyUsedFor": ["headache", "mild to moderate pain", "fever"],
+      "relatedConcernIds": ["headache", "fever-recovery", "body-pain"],
+      "keyCautions": [
+        "Aspirin can irritate the stomach and cause bleeding or ulcers - take with or after food and with plenty of water, as the label directs.",
+        "Do not take with other NSAIDs (ibuprofen, diclofenac, naproxen) or other aspirin-containing products.",
+        "NHS: do not use aspirin or ibuprofen for indigestion unless prescribed - they can make stomach problems worse.",
+        "Aspirin affects blood clotting - tell your doctor if you take blood thinners or have bleeding problems, or before surgery or dental work.",
+        "Ask a doctor first if you have asthma, stomach ulcers, kidney, liver or heart problems."
+      ],
+      "avoidIf": ["Children and teenagers under 16 (risk of Reye's syndrome)", "Known allergy to aspirin or other NSAIDs", "Stomach ulcer, bleeding disorder or active stomach bleeding", "Suspected dengue or unexplained fever with bleeding signs - avoid aspirin/NSAIDs and see a doctor"],
+      "drowsy": false,
+      "kidsNote": "Do not give to children or teenagers under 16 (NHS) because of the risk of Reye's syndrome.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding; aspirin is generally avoided unless a doctor prescribes it.",
+      "prescriptionNote": "Listed as over-the-counter on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Disprin Regular Tablet", "url": "https://www.1mg.com/otc/disprin-regular-325mg-effervescent-tablet-for-fast-relief-from-pain-headaches-migraines-otc543020", "publisher": "1mg"},
+        {"title": "NHS: Aspirin", "url": "https://www.nhs.uk/medicines/aspirin/", "publisher": "NHS"},
+        {"title": "NHS: Diarrhoea and vomiting (no aspirin for under-16s)", "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/", "publisher": "NHS"},
+        {"title": "WHO: Dengue fact sheet (avoid aspirin and ibuprofen)", "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue", "publisher": "WHO"}
+      ]
+    },
+    {
+      "id": "combiflam",
+      "access": "prescription",
+      "brand": "Combiflam",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "pain-fever",
+      "activeIngredients": [{"name": "Ibuprofen", "strength": "400 mg"}, {"name": "Paracetamol", "strength": "325 mg"}],
+      "commonlyUsedFor": ["pain and inflammation such as headache, toothache, body ache, period pain", "fever"],
+      "relatedConcernIds": ["body-pain", "period-cramps", "headache"],
+      "keyCautions": [
+        "Contains BOTH ibuprofen (an NSAID) and paracetamol - do not take with other paracetamol products or other NSAIDs (ibuprofen, aspirin, naproxen, diclofenac). Follow the exact prescription and pack.",
+        "Take with or after food to reduce stomach upset; NHS: ibuprofen tablets should not be taken for more than 10 days unless a doctor advises.",
+        "NHS: ibuprofen may not be suitable if you have a stomach ulcer, asthma, heart, liver or kidney conditions, clotting problems or have had a stroke.",
+        "Stop and seek medical help if you have black or bloody stools, vomiting blood, severe stomach pain, or signs of allergic reaction.",
+        "Avoid drinking a lot of alcohol (NHS ibuprofen guidance)."
+      ],
+      "avoidIf": ["Allergy to ibuprofen, aspirin, other NSAIDs or paracetamol", "Stomach ulcer or stomach bleeding history", "Asthma triggered by painkillers", "Chickenpox (NHS ibuprofen guidance)", "Suspected dengue - avoid NSAIDs and see a doctor", "Heart, liver or kidney disease unless a doctor agrees"],
+      "drowsy": false,
+      "kidsNote": "Not for young children; use only on a doctor's advice for children. Ask a doctor or pharmacist for a child-appropriate product.",
+      "pregnancyNote": "Ibuprofen may not be suitable if you are pregnant or trying to get pregnant (NHS) - ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as prescription-required by Tata 1mg. Use only with a valid prescription; availability at a counter does not make it an OTC medicine.",
+      "sources": [
+        {"title": "Tata 1mg: Combiflam Tablet", "url": "https://www.1mg.com/drugs/combiflam-tablet-325414", "publisher": "1mg"},
+        {"title": "NHS: Ibuprofen for adults", "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/", "publisher": "NHS"},
+        {"title": "NHS: Paracetamol for adults", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/", "publisher": "NHS"},
+        {"title": "WHO: Dengue fact sheet (avoid aspirin and ibuprofen)", "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue", "publisher": "WHO"}
+      ]
+    },
+    {
+      "id": "cetirizine",
+      "access": "prescription",
+      "brand": "Cetirizine 10 mg (Cetzine)",
+      "otherBrands": ["Okacet", "Alerid"],
+      "form": "tablet",
+      "category": "allergy",
+      "activeIngredients": [{"name": "Cetirizine hydrochloride", "strength": "10 mg"}],
+      "commonlyUsedFor": ["allergic rhinitis / hay fever (sneezing, runny nose, itchy eyes)", "itchy skin and hives"],
+      "relatedConcernIds": ["allergy", "cold-cough"],
+      "keyCautions": [
+        "May cause drowsiness in some people - do not drive or operate machinery if affected.",
+        "Alcohol can increase drowsiness.",
+        "Do not take with other antihistamines (including those in cold/allergy combination products) unless a pharmacist confirms it is safe.",
+        "Tell a doctor or pharmacist first if you have kidney failure, epilepsy/seizure risk or difficulty passing urine, or if an allergy test is due (NHS).",
+        "Antihistamines do not treat severe allergic reactions - swelling of lips/tongue/throat or trouble breathing is an emergency."
+      ],
+      "avoidIf": ["Previous allergic reaction to cetirizine or hydroxyzine", "Severe kidney failure unless a doctor advises"],
+      "drowsy": true,
+      "kidsNote": "NHS: suitable for adults and children aged 6+ (tablets/liquid sold over the counter); younger children only on a doctor's or pharmacist's advice and with the right product and dose.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "These Indian brands are listed as prescription-required by Tata 1mg. Use only with a valid prescription; OTC status in another country does not establish local status.",
+      "verificationNote": "Source spot-check on 2026-11-30: Tata 1mg lists Cetzine as cetirizine 10 mg, prescription required. NHS describes cetirizine as an antihistamine for allergy symptoms; its UK availability does not determine Indian prescription rules.",
+      "sources": [
+        {"title": "Tata 1mg: Cetzine Tablet", "url": "https://www.1mg.com/drugs/cetzine-tablet-640732", "publisher": "1mg"},
+        {"title": "Tata 1mg: New Okacet Tablet", "url": "https://www.1mg.com/drugs/new-okacet-tablet-781966", "publisher": "1mg"},
+        {"title": "Tata 1mg: Alerid Tablet", "url": "https://www.1mg.com/drugs/alerid-tablet-67683", "publisher": "1mg"},
+        {"title": "NHS: Cetirizine", "url": "https://www.nhs.uk/medicines/cetirizine/", "publisher": "NHS"},
+        {"title": "NHS: Who can and cannot take cetirizine", "url": "https://www.nhs.uk/medicines/cetirizine/who-can-and-cannot-take-cetirizine/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "levocetirizine",
+      "access": "prescription",
+      "brand": "Levocetirizine 5 mg (Levocet)",
+      "otherBrands": ["Okacet-L"],
+      "form": "tablet",
+      "category": "allergy",
+      "activeIngredients": [{"name": "Levocetirizine dihydrochloride", "strength": "5 mg"}],
+      "commonlyUsedFor": ["allergic rhinitis / hay fever (sneezing, runny nose, itchy eyes)", "itchy skin and hives"],
+      "relatedConcernIds": ["allergy", "cold-cough"],
+      "keyCautions": [
+        "Levocetirizine is closely related to cetirizine (NHS has no separate levocetirizine page - the cetirizine page is the closest NHS reference). Do not take cetirizine and levocetirizine together.",
+        "May cause drowsiness in some people - do not drive or operate machinery if affected; alcohol can add to drowsiness.",
+        "Do not take with other antihistamines unless a pharmacist confirms it is safe.",
+        "Ask a doctor first if you have kidney problems, epilepsy or difficulty passing urine."
+      ],
+      "avoidIf": ["Previous allergic reaction to levocetirizine, cetirizine or hydroxyzine", "Severe kidney disease unless a doctor advises"],
+      "drowsy": true,
+      "kidsNote": "Not for young children unless a doctor or pharmacist advises the right product and dose.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as prescription-required by Tata 1mg. Use only with a valid prescription; availability at a counter does not make it an OTC medicine.",
+      "sources": [
+        {"title": "Tata 1mg: Levocet Tablet", "url": "https://www.1mg.com/drugs/levocet-tablet-69789", "publisher": "1mg"},
+        {"title": "Tata 1mg: Okacet-L Tablet", "url": "https://www.1mg.com/drugs/okacet-l-tablet-157739", "publisher": "1mg"},
+        {"title": "NHS: Cetirizine (related antihistamine)", "url": "https://www.nhs.uk/medicines/cetirizine/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "allegra-120",
+      "access": "prescription",
+      "brand": "Allegra 120 (fexofenadine)",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "allergy",
+      "activeIngredients": [{"name": "Fexofenadine hydrochloride", "strength": "120 mg"}],
+      "commonlyUsedFor": ["allergic rhinitis / hay fever", "itchy skin and hives"],
+      "relatedConcernIds": ["allergy", "cold-cough"],
+      "keyCautions": [
+        "Fexofenadine is classed as a non-drowsy antihistamine, but still check how it affects you before driving.",
+        "Do not take with other antihistamines unless a pharmacist confirms it is safe.",
+        "NHS: tell a doctor or pharmacist if you have liver, kidney or heart problems, if an allergy test is due, or if you are pregnant or breastfeeding."
+      ],
+      "avoidIf": ["Previous allergic reaction to fexofenadine or terfenadine"],
+      "drowsy": false,
+      "kidsNote": "NHS: suitable for adults and children aged 6+; the 120 mg strength is an adult tablet - younger children need a doctor's or pharmacist's advice on the right product and dose.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as prescription-required by Tata 1mg. Use only with a valid prescription; availability at a counter does not make it an OTC medicine.",
+      "sources": [
+        {"title": "Tata 1mg: Allegra 120mg Tablet", "url": "https://www.1mg.com/drugs/allegra-120mg-tablet-68763", "publisher": "1mg"},
+        {"title": "NHS: Fexofenadine", "url": "https://www.nhs.uk/medicines/fexofenadine/", "publisher": "NHS"},
+        {"title": "NHS: Who can and cannot take fexofenadine", "url": "https://www.nhs.uk/medicines/fexofenadine/who-can-and-cannot-take-fexofenadine/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "vicks-vaporub",
+      "access": "otc",
+      "brand": "Vicks VapoRub",
+      "otherBrands": ["Vicks VapoRub Xtra Strong"],
+      "form": "balm",
+      "category": "cold-flu",
+      "activeIngredients": [{"name": "Mentha arvensis oil (menthol)", "strength": "2.82% w/w"}, {"name": "Karpoor (camphor)", "strength": "5.25% w/w"}, {"name": "Eucalyptus oil", "strength": "1.35% w/w"}],
+      "commonlyUsedFor": ["blocked nose and cough from a cold (external rub on chest/neck)", "headache relief (Xtra Strong)"],
+      "relatedConcernIds": ["cold-cough", "headache"],
+      "keyCautions": [
+        "For external use only - do not swallow.",
+        "Do not apply to broken or irritated skin, near eyes, or inside the nostrils.",
+        "Keep out of reach of children; do not apply on or near a young child's nose or face without advice from a doctor or pharmacist.",
+        "Stop use if rash, irritation or breathing difficulty occurs."
+      ],
+      "avoidIf": ["Allergy to menthol, camphor or eucalyptus", "Broken, burnt or irritated skin", "Young children unless the pack label and a doctor/pharmacist say it is suitable"],
+      "drowsy": false,
+      "kidsNote": "Follow the pack label for the age limit (the Xtra Strong pack says adults and children above 6 years). Do not apply near a young child's nose or face without advice from a doctor or pharmacist.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as an over-the-counter (Ayurvedic proprietary) product on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Vicks VapoRub Balm", "url": "https://www.1mg.com/otc/vicks-vaporub-balm-with-menthol-camphor-eucalyptus-oil-relieves-6-symptoms-of-cough-cold-goodness-of-ayurveda-otc842464", "publisher": "1mg"},
+        {"title": "Tata 1mg: Vicks VapoRub Xtra Strong Balm", "url": "https://www.1mg.com/otc/vicks-vaporub-xtra-strong-balm-for-cough-cold-headache-relief-otc790233", "publisher": "1mg"},
+        {"title": "NHS: Common cold", "url": "https://www.nhs.uk/conditions/common-cold/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "strepsils",
+      "access": "otc",
+      "brand": "Strepsils medicated throat lozenges",
+      "otherBrands": [],
+      "form": "lozenge",
+      "category": "cough-throat",
+      "activeIngredients": [{"name": "2,4-Dichlorobenzyl alcohol", "strength": "1.2 mg per lozenge"}, {"name": "Amylmetacresol", "strength": "0.6 mg per lozenge"}],
+      "commonlyUsedFor": ["sore throat and throat irritation"],
+      "relatedConcernIds": ["sore-throat", "cold-cough"],
+      "keyCautions": [
+        "Suck the lozenge slowly; do not chew or swallow whole.",
+        "Tata 1mg's page gives a maximum of 12 lozenges in 24 hours - follow your pack label.",
+        "Contains sugar (and menthol in some flavours) - people with diabetes should check the label.",
+        "NHS: see a doctor if a sore throat does not improve after a week, or if you have difficulty breathing or swallowing, drooling, or a very high temperature."
+      ],
+      "avoidIf": ["Allergy to any ingredient", "Young children who might choke on a lozenge"],
+      "drowsy": false,
+      "kidsNote": "Lozenges are a choking risk for young children - follow the pack's age limit and ask a doctor or pharmacist for children.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as over-the-counter on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Strepsils Medicated Throat Lozenges", "url": "https://www.1mg.com/otc/strepsils-medicated-throat-lozenges-for-sore-throat-flavour-orange-otc962491", "publisher": "1mg"},
+        {"title": "NHS: Sore throat", "url": "https://www.nhs.uk/symptoms/sore-throat/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "benadryl-syrup",
+      "access": "prescription",
+      "brand": "Benadryl cough syrup (India)",
+      "otherBrands": [],
+      "form": "syrup",
+      "category": "cough-throat",
+      "activeIngredients": [{"name": "Diphenhydramine hydrochloride", "strength": "14.08 mg per 5 ml"}, {"name": "Ammonium chloride", "strength": "138 mg per 5 ml"}, {"name": "Sodium citrate", "strength": "57.03 mg per 5 ml"}],
+      "commonlyUsedFor": ["cough with chest congestion / phlegm"],
+      "relatedConcernIds": ["cold-cough"],
+      "keyCautions": [
+        "Contains diphenhydramine, a sedating antihistamine - causes drowsiness; do not drive or operate machinery; avoid alcohol.",
+        "Not the same as Benadryl DR syrup, which contains dextromethorphan 15 mg/5 ml for dry cough - check the pack.",
+        "Use the measuring cup supplied and follow the label; do not combine with other cough/cold or antihistamine products without checking with a pharmacist.",
+        "NHS: diphenhydramine can make lung problems such as asthma or COPD worse - ask a doctor first.",
+        "See a doctor if the cough lasts more than 3 weeks, or you lose weight for no reason; get urgent help for chest pain, trouble breathing or coughing up blood (NHS cough guidance)."
+      ],
+      "avoidIf": ["Allergy to diphenhydramine or other antihistamines", "Glaucoma, difficulty passing urine, epilepsy or severe asthma unless a doctor agrees", "Taking sleeping tablets, sedatives or alcohol"],
+      "drowsy": true,
+      "kidsNote": "NHS: diphenhydramine cough/cold products can be given to children aged 6 and over only after checking with a pharmacist or doctor; never to help a child sleep. Follow the pack age limit.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as prescription-required by Tata 1mg. Use only with a valid prescription; availability at a counter does not make it an OTC medicine.",
+      "sources": [
+        {"title": "Tata 1mg: Benadryl Syrup", "url": "https://www.1mg.com/drugs/benadryl-syrup-114690", "publisher": "1mg"},
+        {"title": "Tata 1mg: Benadryl DR Syrup", "url": "https://www.1mg.com/drugs/benadryl-dr-syrup-90438", "publisher": "1mg"},
+        {"title": "NHS: Diphenhydramine", "url": "https://www.nhs.uk/medicines/diphenhydramine/", "publisher": "NHS"},
+        {"title": "NHS: Who can and cannot take diphenhydramine", "url": "https://www.nhs.uk/medicines/diphenhydramine/who-can-and-cannot-take-diphenhydramine/", "publisher": "NHS"},
+        {"title": "NHS: Cough", "url": "https://www.nhs.uk/symptoms/cough/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "digene",
+      "access": "otc",
+      "brand": "Digene antacid tablet",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "acidity-gas",
+      "activeIngredients": [{"name": "Dried aluminium hydroxide gel", "strength": "300 mg"}, {"name": "Magnesium aluminium silicate hydrate", "strength": "50 mg"}, {"name": "Magnesium hydroxide", "strength": "25 mg"}, {"name": "Simethicone", "strength": "25 mg"}],
+      "commonlyUsedFor": ["acidity, heartburn, indigestion", "gas and bloating"],
+      "relatedConcernIds": ["acidity", "indigestion", "bloating-gas"],
+      "keyCautions": [
+        "Antacids relieve symptoms for a few hours only; NHS: long-term use is not recommended - see a doctor if you need them regularly.",
+        "Digene gel is a different (liquid) product whose composition is not verified here - check the pack.",
+        "Chew or take as the label directs; do not exceed the label dose.",
+        "Contains aluminium and magnesium salts - ask a doctor first if you have kidney disease.",
+        "Antacids can interfere with how some other medicines are absorbed - ask a pharmacist if you take regular medicines.",
+        "See a doctor urgently for severe or persistent stomach pain, vomiting blood, black stools, trouble swallowing, unexplained weight loss, or chest pain (which could be a heart problem)."
+      ],
+      "avoidIf": ["Severe kidney disease unless a doctor advises", "Allergy to any ingredient"],
+      "drowsy": false,
+      "kidsNote": "Follow the pack's age limit; ask a doctor or pharmacist before giving to children.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as over-the-counter on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Digene Antacid Antigas Tablet", "url": "https://www.1mg.com/otc/digene-antacid-antigas-tablet-for-acidity-gas-stomach-care-flavour-mint-otc323068", "publisher": "1mg"},
+        {"title": "NHS: Antacids", "url": "https://www.nhs.uk/medicines/antacids/", "publisher": "NHS"},
+        {"title": "NHS: Indigestion", "url": "https://www.nhs.uk/conditions/indigestion/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "gelusil-mps",
+      "access": "otc",
+      "brand": "Gelusil MPS tablet",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "acidity-gas",
+      "activeIngredients": [{"name": "Activated dimethicone (simethicone)", "strength": "50 mg"}, {"name": "Magnesium hydroxide", "strength": "250 mg"}, {"name": "Dried aluminium hydroxide", "strength": "250 mg"}, {"name": "Magnesium aluminium silicate hydrate", "strength": "50 mg"}],
+      "commonlyUsedFor": ["acidity, heartburn, indigestion", "gas and bloating"],
+      "relatedConcernIds": ["acidity", "indigestion", "bloating-gas"],
+      "keyCautions": [
+        "Tata 1mg's page gives a maximum of 12 tablets in 24 hours and advises not using for more than 2 weeks without a physician's advice - follow your pack label.",
+        "NHS: antacids relieve symptoms for a few hours; long-term use is not recommended - see a doctor if you need them regularly.",
+        "Contains aluminium and magnesium salts - ask a doctor first if you have kidney disease.",
+        "Antacids can interfere with how some other medicines are absorbed - ask a pharmacist if you take regular medicines.",
+        "See a doctor urgently for severe or persistent stomach pain, vomiting blood, black stools, trouble swallowing or unexplained weight loss."
+      ],
+      "avoidIf": ["Severe kidney disease unless a doctor advises", "Allergy to any ingredient"],
+      "drowsy": false,
+      "kidsNote": "Follow the pack's age limit; ask a doctor or pharmacist before giving to children.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as over-the-counter on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Gelusil MPS Chewable Tablet", "url": "https://www.1mg.com/otc/gelusil-mps-chewable-tablet-mint-otc554277", "publisher": "1mg"},
+        {"title": "NHS: Antacids", "url": "https://www.nhs.uk/medicines/antacids/", "publisher": "NHS"},
+        {"title": "NHS: Heartburn and acid reflux", "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "eno",
+      "access": "otc",
+      "brand": "ENO powder (regular)",
+      "otherBrands": [],
+      "form": "powder",
+      "category": "acidity-gas",
+      "activeIngredients": [{"name": "Svarjiksara (sodium bicarbonate)", "strength": "2.94 g per 5 g"}, {"name": "Nimbukamlam (citric acid)", "strength": "2.06 g per 5 g"}],
+      "commonlyUsedFor": ["acidity and heartburn", "indigestion with gas"],
+      "relatedConcernIds": ["acidity", "indigestion", "bloating-gas"],
+      "keyCautions": [
+        "Composition note: Tata 1mg lists the Indian ENO as an Ayurvedic proprietary product made of sodium bicarbonate (svarjiksara) and citric acid (nimbukamlam).",
+        "Contains sodium - ask a doctor first if you have high blood pressure, heart failure, kidney disease or are on a low-salt diet.",
+        "Dissolve in water as the label directs and drink after the fizzing settles; do not take it dry.",
+        "NHS: antacid-type remedies give short-term relief only - see a doctor if you need them regularly.",
+        "See a doctor urgently for severe stomach pain, vomiting blood, black stools or chest pain."
+      ],
+      "avoidIf": ["Low-salt (sodium-restricted) diet unless a doctor agrees", "Kidney disease or heart failure unless a doctor agrees"],
+      "drowsy": false,
+      "kidsNote": "Follow the pack's age limit; ask a doctor or pharmacist before giving to children.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as an over-the-counter (Ayurvedic proprietary) product on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: ENO Powder (Regular)", "url": "https://www.1mg.com/otc/eno-powder-provides-fast-relief-from-acidity-flavour-regular-otc502045", "publisher": "1mg"},
+        {"title": "NHS: Antacids", "url": "https://www.nhs.uk/medicines/antacids/", "publisher": "NHS"},
+        {"title": "NHS: Heartburn and acid reflux", "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "pudin-hara",
+      "access": "otc",
+      "brand": "Dabur Pudin Hara Pearls",
+      "otherBrands": [],
+      "form": "capsule",
+      "category": "acidity-gas",
+      "activeIngredients": [{"name": "Peppermint oil (Pudina satva)", "strength": "0.174 ml per soft gel"}, {"name": "Spearmint oil", "strength": "0.034 ml per soft gel"}],
+      "commonlyUsedFor": ["indigestion, gas and stomach ache"],
+      "relatedConcernIds": ["indigestion", "bloating-gas"],
+      "keyCautions": [
+        "Peppermint oil can worsen heartburn or acid reflux in some people - stop if symptoms worsen.",
+        "Swallow the soft gel whole as the label directs; do not chew.",
+        "Follow the pack label for dose; Tata 1mg lists 1 pearl twice a day for adults and once a day for children over 12.",
+        "See a doctor if gas, bloating or stomach pain is regular, or comes with weight loss, blood in stools, vomiting or fever (NHS flatulence/bloating guidance)."
+      ],
+      "avoidIf": ["Allergy to peppermint or spearmint", "Gallstones, severe liver disease or significant reflux unless a doctor agrees"],
+      "drowsy": false,
+      "kidsNote": "Tata 1mg lists use only for children over 12 years - follow the pack label.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as an over-the-counter (Ayurvedic) product on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Dabur Pudin Hara Pearls", "url": "https://www.1mg.com/otc/dabur-pudin-hara-pearls-for-indigestion-gas-stomach-ache-otc255194", "publisher": "1mg"},
+        {"title": "NHS: Flatulence", "url": "https://www.nhs.uk/symptoms/flatulence/", "publisher": "NHS"},
+        {"title": "NHS: Bloating", "url": "https://www.nhs.uk/symptoms/bloating/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "electral-ors",
+      "access": "otc",
+      "brand": "Electral ORS powder (WHO-formula oral rehydration salts)",
+      "otherBrands": [],
+      "form": "sachet",
+      "category": "loose-motions",
+      "activeIngredients": [{"name": "Sodium chloride", "strength": "0.52 g per 4.4 g sachet"}, {"name": "Potassium chloride", "strength": "0.30 g per 4.4 g sachet"}, {"name": "Sodium citrate", "strength": "0.58 g per 4.4 g sachet"}, {"name": "Dextrose anhydrous", "strength": "2.70 g per 4.4 g sachet"}],
+      "commonlyUsedFor": ["replacing fluids and salts lost in diarrhoea, vomiting or heavy sweating (dehydration)"],
+      "relatedConcernIds": ["loose-motions", "dehydration", "nausea"],
+      "keyCautions": [
+        "Mix with exactly the volume of clean (safe, boiled and cooled) water stated on the pack - do not make it more or less concentrated. The Electral pack on Tata 1mg is for 200 ml per sachet.",
+        "WHO: ORS (clean water with sugar and salt) is the recommended treatment to replace fluid lost in diarrhoea.",
+        "Take small, frequent sips if vomiting.",
+        "Seek medical help if diarrhoea lasts more than a few days, there is blood in the stool, you cannot keep fluids down, or dehydration signs persist - especially in babies, young children, older adults and pregnant women.",
+        "Ask a doctor first if you have kidney disease, heart failure or diabetes, or are on a salt-restricted diet."
+      ],
+      "avoidIf": ["Unable to drink or persistent vomiting - needs medical care (possible drip)", "Kidney failure or severe heart failure unless a doctor advises"],
+      "drowsy": false,
+      "kidsNote": "ORS is used for children too, but follow the pack/doctor's guidance on volume; take babies and young children with dehydration or bloody diarrhoea to a doctor. WHO recommends a 10-14 day zinc course for children with diarrhoea.",
+      "pregnancyNote": "ORS is generally used in pregnancy and breastfeeding, but ask a doctor or pharmacist if diarrhoea or vomiting is severe or lasts long.",
+      "prescriptionNote": "Listed as an over-the-counter product on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Electral Powder (ORS)", "url": "https://www.1mg.com/otc/electral-powder-ors-for-replenishing-body-fluids-electrolytes-for-stomach-care-otc58951", "publisher": "1mg"},
+        {"title": "WHO: Diarrhoeal disease fact sheet", "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease", "publisher": "WHO"},
+        {"title": "NHS: Dehydration", "url": "https://www.nhs.uk/conditions/dehydration/", "publisher": "NHS"},
+        {"title": "NHS: Diarrhoea and vomiting", "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "loperamide",
+      "access": "prescription",
+      "brand": "Loperamide 2 mg (Eldoper)",
+      "otherBrands": ["Imodium"],
+      "form": "capsule",
+      "category": "loose-motions",
+      "activeIngredients": [{"name": "Loperamide hydrochloride", "strength": "2 mg"}],
+      "commonlyUsedFor": ["short-term relief of sudden diarrhoea in adults"],
+      "relatedConcernIds": ["loose-motions"],
+      "keyCautions": [
+        "NHS: loperamide is sold over the counter only for people aged 12 and over, for short-term diarrhoea; do not give to children under 12 unless a doctor prescribes it.",
+        "Drink plenty of fluids or ORS - loperamide does not replace lost fluid.",
+        "NHS: do not take if you have diarrhoea after antibiotics, a flare-up of ulcerative colitis, are constipated or have a swollen stomach.",
+        "NHS: talk to a doctor if diarrhoea lasts more than 48 hours, if there is blood in the stool with a high temperature (possible dysentery), or if you have liver problems.",
+        "Do not take more than the label dose - high doses of loperamide can cause serious heart problems."
+      ],
+      "avoidIf": ["Bloody diarrhoea or diarrhoea with high fever", "Diarrhoea after antibiotics", "Ulcerative colitis flare-up", "Constipation or a swollen stomach", "Children under 12 (NHS)"],
+      "drowsy": false,
+      "kidsNote": "NHS: only for ages 12 and over off the shelf; under-12s only if prescribed by a doctor.",
+      "pregnancyNote": "NHS: talk to a doctor or pharmacist before use if pregnant or breastfeeding.",
+      "prescriptionNote": "Eldoper and Imodium are listed as prescription-required by Tata 1mg. Use only with a valid prescription; availability at a counter does not make them OTC medicines.",
+      "sources": [
+        {"title": "Tata 1mg: Eldoper 2mg Capsule", "url": "https://www.1mg.com/drugs/eldoper-2mg-capsule-941286", "publisher": "1mg"},
+        {"title": "Tata 1mg: Imodium Capsule", "url": "https://www.1mg.com/drugs/imodium-capsule-135618", "publisher": "1mg"},
+        {"title": "NHS: Loperamide", "url": "https://www.nhs.uk/medicines/loperamide/", "publisher": "NHS"},
+        {"title": "NHS: Who can and cannot take loperamide", "url": "https://www.nhs.uk/medicines/loperamide/who-can-and-cannot-take-loperamide/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "sat-isabgol",
+      "access": "otc",
+      "brand": "Sat Isabgol (ispaghula / psyllium husk)",
+      "otherBrands": ["Fybogel (UK)"],
+      "form": "powder",
+      "category": "constipation",
+      "activeIngredients": [{"name": "Ispaghula (psyllium) husk", "strength": "per pack label"}],
+      "commonlyUsedFor": ["constipation (bulk-forming fibre laxative)"],
+      "relatedConcernIds": ["constipation"],
+      "keyCautions": [
+        "Take with plenty of water as the label directs - never swallow the dry husk; drink fluids through the day.",
+        "It can take a few days to work and is not a quick laxative.",
+        "NHS (ispaghula/Fybogel): not suitable if you have swallowing or throat problems, a bowel blockage, an unexplained change in your poo for more than 2 weeks, or blood in your poo.",
+        "See a doctor if there is tummy pain with sickness (possible bowel blockage).",
+        "Take medicines a gap apart from fibre supplements as a pharmacist advises, since fibre can slow absorption of some medicines."
+      ],
+      "avoidIf": ["Difficulty swallowing or a narrowed oesophagus/bowel", "Suspected bowel blockage or severe stomach pain with vomiting", "Blood in stool or unexplained change in bowel habit - see a doctor first"],
+      "drowsy": false,
+      "kidsNote": "NHS: Fybogel is for under-6s only if prescribed; follow the pack's age limit and ask a doctor or pharmacist for children.",
+      "pregnancyNote": "NHS says ispaghula husk (Fybogel) is suitable for most adults including in pregnancy and breastfeeding - still check with a doctor or pharmacist.",
+      "prescriptionNote": "Listed as an over-the-counter product on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Telephone Brand Sat Isabgol (Psyllium Husk)", "url": "https://www.1mg.com/otc/telephone-brand-sat-isabgol-psyllium-husk-otc324027", "publisher": "1mg"},
+        {"title": "NHS: Fybogel (ispaghula husk)", "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/", "publisher": "NHS"},
+        {"title": "NHS: Who can and cannot take Fybogel", "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/", "publisher": "NHS"},
+        {"title": "NHS: Constipation", "url": "https://www.nhs.uk/conditions/constipation/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "dulcolax",
+      "access": "otc",
+      "brand": "Dulcolax (bisacodyl) tablet",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "constipation",
+      "activeIngredients": [{"name": "Bisacodyl", "strength": "5 mg"}],
+      "commonlyUsedFor": ["short-term relief of constipation (stimulant laxative)"],
+      "relatedConcernIds": ["constipation"],
+      "keyCautions": [
+        "A stimulant laxative - may cause stomach cramps or diarrhoea; not for regular long-term use unless a doctor advises.",
+        "NHS: not suitable if you are dehydrated, have severe stomach pain with nausea or vomiting, appendicitis, a bowel blockage, ulcerative colitis or Crohn's disease.",
+        "Swallow whole with water as the label directs; do not take with milk or antacids if the pack says so.",
+        "Drink enough fluids and eat fibre; see a doctor if constipation is persistent, there is blood in the stool or unexplained weight loss."
+      ],
+      "avoidIf": ["Severe stomach pain, nausea or vomiting", "Suspected bowel obstruction or appendicitis", "Dehydration", "Inflammatory bowel disease unless a doctor advises"],
+      "drowsy": false,
+      "kidsNote": "NHS: for adults aged 18+; 12-17 only if a doctor or pharmacist says so. Not for younger children without medical advice.",
+      "pregnancyNote": "NHS: bisacodyl may not be suitable if you are pregnant or breastfeeding - ask a doctor or pharmacist first.",
+      "prescriptionNote": "Listed as over-the-counter on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Dulcolax Tablet", "url": "https://www.1mg.com/drugs/dulcolax-tablet-337710", "publisher": "1mg"},
+        {"title": "NHS: Bisacodyl", "url": "https://www.nhs.uk/medicines/bisacodyl/", "publisher": "NHS"},
+        {"title": "NHS: Who can and cannot take bisacodyl", "url": "https://www.nhs.uk/medicines/bisacodyl/who-can-and-cannot-take-bisacodyl/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "volini-gel",
+      "access": "otc",
+      "brand": "Volini pain relief gel",
+      "otherBrands": [],
+      "form": "gel",
+      "category": "muscle-pain",
+      "activeIngredients": [{"name": "Diclofenac diethylamine (equivalent to diclofenac sodium)", "strength": "1% w/w"}, {"name": "Methyl salicylate", "strength": "per pack label"}, {"name": "Menthol", "strength": "per pack label"}, {"name": "Linseed oil", "strength": "per pack label"}],
+      "commonlyUsedFor": ["muscle pain, sprains, back and joint pain, neck pain"],
+      "relatedConcernIds": ["body-pain", "muscle-cramps"],
+      "keyCautions": [
+        "For external use only - apply to intact skin; do not apply to broken skin, wounds, rashes, eyes or mouth. Wash hands after use.",
+        "Contains diclofenac, an NSAID. NHS: do not use diclofenac gel more than 4 times in any 24-hour period (check your pack's own limit) and use the lowest dose for the shortest time.",
+        "NHS: tell a doctor or pharmacist before using diclofenac if you have asthma, an allergy to aspirin or other NSAIDs, stomach ulcers or bleeding, high blood pressure, heart failure, severe liver or kidney disease, a clotting disorder, lupus, Crohn's disease or ulcerative colitis.",
+        "NHS: if anyone swallows diclofenac gel, get medical advice urgently.",
+        "Stop use and see a doctor if skin rash, irritation or breathing difficulty occurs, or if pain does not improve."
+      ],
+      "avoidIf": ["Allergy to diclofenac, aspirin or other NSAIDs", "Asthma triggered by painkillers", "Broken, burnt or infected skin", "Pregnancy or breastfeeding unless a doctor advises (NHS)"],
+      "drowsy": false,
+      "kidsNote": "NHS: diclofenac gel is for children 14 years and over only when prescribed. Keep out of reach of children; ask a doctor before using on children.",
+      "pregnancyNote": "NHS lists being pregnant, planning to get pregnant or breastfeeding as a reason to check with a doctor before using diclofenac - ask a doctor or pharmacist first.",
+      "prescriptionNote": "Listed as over-the-counter on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Volini Pain Relief Gel", "url": "https://www.1mg.com/otc/volini-pain-relief-gel-for-sprain-muscle-joint-neck-low-back-pain-bone-joint-muscle-care-otc138818", "publisher": "1mg"},
+        {"title": "NHS: Who can and cannot take or use diclofenac", "url": "https://www.nhs.uk/medicines/diclofenac/who-can-and-cannot-take-or-use-diclofenac/", "publisher": "NHS"},
+        {"title": "NHS: How and when to take or use diclofenac", "url": "https://www.nhs.uk/medicines/diclofenac/how-and-when-to-take-or-use-diclofenac/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "moov",
+      "access": "otc",
+      "brand": "Moov pain relief ointment",
+      "otherBrands": [],
+      "form": "ointment",
+      "category": "muscle-pain",
+      "activeIngredients": [{"name": "Wintergreen oil (methyl salicylate)", "strength": "15%"}, {"name": "Nilgiri (eucalyptus) oil", "strength": "2%"}, {"name": "Turpentine oil", "strength": "3%"}, {"name": "Mint extract", "strength": "5%"}],
+      "commonlyUsedFor": ["back pain, joint pain, knee pain and muscle pain"],
+      "relatedConcernIds": ["body-pain", "muscle-cramps"],
+      "keyCautions": [
+        "For external use only - do not swallow; do not apply to broken skin, wounds, eyes, mouth or mucous membranes. Wash hands after use.",
+        "Contains wintergreen oil (methyl salicylate, an aspirin-like compound) - avoid if you are allergic to aspirin/salicylates, and ask a doctor first if you take blood thinners.",
+        "Do not apply under tight bandages or with a heating pad unless the label says so - this can cause skin burns.",
+        "Stop use and see a doctor if rash, burning or irritation occurs, or if pain does not improve."
+      ],
+      "avoidIf": ["Allergy to aspirin or salicylates", "Broken, burnt or irritated skin"],
+      "drowsy": false,
+      "kidsNote": "Follow the pack label; ask a doctor or pharmacist before use on children. Keep out of reach of children.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as over-the-counter on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Moov Pain Relief Ointment", "url": "https://www.1mg.com/otc/moov-pain-relief-ointment-for-back-pain-joint-pain-knee-pain-muscle-pain-otc298649", "publisher": "1mg"},
+        {"title": "NHS: Leg cramps", "url": "https://www.nhs.uk/conditions/leg-cramps/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "zandu-balm",
+      "access": "otc",
+      "brand": "Zandu Balm",
+      "otherBrands": [],
+      "form": "balm",
+      "category": "headache-balm",
+      "activeIngredients": [{"name": "Mentha oil (menthol)", "strength": "per pack label"}, {"name": "Nilgiri (eucalyptus) oil", "strength": "per pack label"}, {"name": "Ajwain (thymol) oil", "strength": "per pack label"}, {"name": "Gaultheria (wintergreen) oil", "strength": "per pack label"}],
+      "commonlyUsedFor": ["headache, body ache and blocked nose from cold (external rub)"],
+      "relatedConcernIds": ["headache", "body-pain", "cold-cough"],
+      "keyCautions": [
+        "For external use only - do not swallow; keep away from eyes, mouth, nostrils and broken skin. Wash hands after use.",
+        "The classic Amrutanjan pain balm is a different product, not individually verified here - check the pack.",
+        "Contains wintergreen oil (a salicylate) - avoid if allergic to aspirin/salicylates.",
+        "Keep out of reach of children; do not apply on or near a young child's nose or face without advice from a doctor or pharmacist.",
+        "Balms only soothe symptoms - see a doctor for a sudden severe headache, headache with stiff neck, fever, confusion, vision changes or after a head injury (NHS headaches guidance)."
+      ],
+      "avoidIf": ["Allergy to any ingredient (menthol, eucalyptus, wintergreen)", "Broken, burnt or irritated skin"],
+      "drowsy": false,
+      "kidsNote": "Follow the pack label; ask a doctor or pharmacist before use on young children.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as an over-the-counter product on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Zandu Balm", "url": "https://www.1mg.com/otc/zandu-balm-effective-relief-from-cold-headache-body-ache-otc629666", "publisher": "1mg"},
+        {"title": "NHS: Headaches", "url": "https://www.nhs.uk/symptoms/headaches/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "amrutanjan-headache-roll-on",
+      "access": "otc",
+      "brand": "Amrutanjan Headache Roll-On",
+      "otherBrands": [],
+      "form": "balm",
+      "category": "headache-balm",
+      "activeIngredients": [{"name": "Pudinah satva (menthol)", "strength": "35%"}, {"name": "Karpura satva (camphor)", "strength": "15%"}, {"name": "Gandhapura oil (wintergreen / methyl salicylate)", "strength": "20%"}],
+      "commonlyUsedFor": ["headache (external roll-on on the forehead/temples)"],
+      "relatedConcernIds": ["headache"],
+      "keyCautions": [
+        "For external use only - keep away from eyes, mouth and broken skin. Wash hands after use.",
+        "Contains camphor, menthol and wintergreen oil (a salicylate) - avoid if allergic to aspirin/salicylates; keep out of reach of children.",
+        "Do not apply near a young child's nose or face without advice from a doctor or pharmacist.",
+        "NHS: see a doctor urgently for a sudden, extremely painful headache, headache with stiff neck, fever, rash, confusion, weakness, speech or vision problems, or after a head injury."
+      ],
+      "avoidIf": ["Allergy to any ingredient", "Broken, burnt or irritated skin"],
+      "drowsy": false,
+      "kidsNote": "Follow the pack label; ask a doctor or pharmacist before use on children.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as an over-the-counter product on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Amrutanjan Headache Non-Greasy Roll-On", "url": "https://www.1mg.com/otc/amrutanjan-headache-non-greasy-roll-on-otc540672", "publisher": "1mg"},
+        {"title": "NHS: Headaches", "url": "https://www.nhs.uk/symptoms/headaches/", "publisher": "NHS"}
+      ]
+    },
+    {
+      "id": "limcee",
+      "access": "otc",
+      "brand": "Limcee chewable tablet (vitamin C)",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "supplement",
+      "activeIngredients": [{"name": "Ascorbic acid (vitamin C)", "strength": "100 mg"}, {"name": "Sodium ascorbate (equivalent to 400 mg ascorbic acid)", "strength": "450 mg"}],
+      "commonlyUsedFor": ["vitamin C supplementation", "support for immunity and general wellbeing when diet is lacking"],
+      "relatedConcernIds": ["immunity"],
+      "keyCautions": [
+        "Each tablet provides about 500 mg vitamin C in total (ascorbic acid plus sodium ascorbate) - far more than the amount most adults need daily from food.",
+        "NHS: taking more than 1,000 mg of vitamin C a day can cause stomach pain, diarrhoea and flatulence.",
+        "Contains sodium ascorbate - count it toward sodium intake if you are on a salt-restricted diet.",
+        "Ask a doctor first if you have kidney stones, kidney disease, iron overload (haemochromatosis) or G6PD deficiency.",
+        "Vitamin C tablets do not prevent or cure colds; a varied diet with fruit and vegetables is the best source."
+      ],
+      "avoidIf": ["History of kidney stones unless a doctor agrees", "Iron-overload conditions or G6PD deficiency unless a doctor agrees"],
+      "drowsy": false,
+      "kidsNote": "Follow the pack's age limit; ask a doctor or pharmacist before giving to children.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding.",
+      "prescriptionNote": "Listed as an over-the-counter supplement on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Limcee Vitamin C Chewable Tablet", "url": "https://www.1mg.com/otc/limcee-vitamin-c-chewable-tablet-flavour-orange-otc173959", "publisher": "1mg"},
+        {"title": "NHS: Vitamin C", "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-c/", "publisher": "NHS"},
+        {"title": "NIH ODS: Vitamin C fact sheet for consumers", "url": "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/", "publisher": "NIH Office of Dietary Supplements"}
+      ]
+    },
+    {
+      "id": "shelcal-500",
+      "access": "otc",
+      "brand": "Shelcal 500 (calcium + vitamin D3)",
+      "otherBrands": [],
+      "form": "tablet",
+      "category": "supplement",
+      "activeIngredients": [{"name": "Elemental calcium (as calcium carbonate)", "strength": "500 mg"}, {"name": "Vitamin D3 (cholecalciferol)", "strength": "250 IU"}],
+      "commonlyUsedFor": ["calcium and vitamin D supplementation for bone health"],
+      "relatedConcernIds": ["bone-health"],
+      "keyCautions": [
+        "NHS: taking more than 1,500 mg of calcium a day from supplements could cause stomach pain and diarrhoea; 1,500 mg or less is unlikely to cause harm - count calcium from food and other supplements too.",
+        "Shelcal HD and Shelcal XT are different, prescription-listed products - do not swap one for another.",
+        "Calcium supplements can interfere with absorption of some medicines (e.g. some antibiotics, thyroid and osteoporosis tablets) - ask a pharmacist about spacing.",
+        "Ask a doctor first if you have kidney stones, kidney disease, high blood calcium or sarcoidosis.",
+        "NHS: for most adults, 10 micrograms (400 IU) of vitamin D a day is enough; do not combine several vitamin D products without checking the total.",
+        "Take after food as the pack directs; supplements do not replace calcium-rich foods such as milk, curd, ragi and leafy greens."
+      ],
+      "avoidIf": ["High blood calcium or kidney stones unless a doctor advises", "Severe kidney disease unless a doctor advises"],
+      "drowsy": false,
+      "kidsNote": "Not for children unless a doctor or pharmacist advises the right product and dose.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding (calcium needs are higher in pregnancy, but the right product and dose should be advised).",
+      "prescriptionNote": "Shelcal 500 is listed as an over-the-counter supplement on Tata 1mg (Shelcal HD and XT are listed as prescription-required); regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Shelcal 500 Calcium + Vitamin D3 Tablet", "url": "https://www.1mg.com/otc/shelcal-500-calcium-vitamin-d3-tablet-for-bones-joints-muscles-care-supports-immunity-daily-mineral-blend-otc137210", "publisher": "1mg"},
+        {"title": "NHS: Calcium", "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/", "publisher": "NHS"},
+        {"title": "NHS: Vitamin D", "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/", "publisher": "NHS"},
+        {"title": "NIH ODS: Calcium fact sheet for consumers", "url": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/", "publisher": "NIH Office of Dietary Supplements"}
+      ]
+    },
+    {
+      "id": "becosules",
+      "access": "otc",
+      "brand": "Becosules capsule (B-complex with vitamin C)",
+      "otherBrands": [],
+      "form": "capsule",
+      "category": "supplement",
+      "activeIngredients": [{"name": "Thiamine mononitrate (B1)", "strength": "10 mg"}, {"name": "Riboflavin (B2)", "strength": "10 mg"}, {"name": "Pyridoxine (B6)", "strength": "3 mg"}, {"name": "Vitamin B12 (cyanocobalamin)", "strength": "15 mcg"}, {"name": "Niacinamide (B3)", "strength": "100 mg"}, {"name": "Calcium pantothenate (B5)", "strength": "50 mg"}, {"name": "Folic acid", "strength": "1.5 mg"}, {"name": "Ascorbic acid (vitamin C)", "strength": "150 mg"}, {"name": "Biotin", "strength": "100 mcg"}],
+      "commonlyUsedFor": ["B-complex and vitamin C supplementation", "support during poor diet or recovery; 1mg also lists mouth ulcers"],
+      "relatedConcernIds": ["low-energy", "immunity"],
+      "keyCautions": [
+        "A supplement, not a treatment for tiredness unless a vitamin deficiency is the cause - NHS: most people get enough B vitamins from a varied diet.",
+        "Do not combine with other multivitamin or B-complex products without checking the total; NHS: taking 200 mg or more of vitamin B6 a day over a long time can cause nerve damage (this capsule contains only 3 mg, but other supplements may add up).",
+        "Folic acid at higher doses can hide vitamin B12 deficiency - ask a doctor if you have anaemia or take medicines for epilepsy.",
+        "Persistent tiredness, recurring mouth ulcers or numbness/tingling need a doctor's check rather than self-treatment (NHS mouth ulcers guidance)."
+      ],
+      "avoidIf": ["Allergy to any ingredient", "Already taking a high-dose B-complex or multivitamin without medical advice"],
+      "drowsy": false,
+      "kidsNote": "Not for children unless a doctor or pharmacist advises the right product and dose.",
+      "pregnancyNote": "Ask a doctor or pharmacist before use in pregnancy or breastfeeding - do not add extra vitamin products to prescribed prenatal supplements without advice.",
+      "prescriptionNote": "Listed as an over-the-counter supplement on Tata 1mg; regulations vary - follow the pack label.",
+      "sources": [
+        {"title": "Tata 1mg: Becosules Capsule", "url": "https://www.1mg.com/otc/becosules-capsule-with-b-complex-vitamin-c-for-mouth-ulcers-otc114687", "publisher": "1mg"},
+        {"title": "NHS: Vitamin B", "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/", "publisher": "NHS"},
+        {"title": "NHS: Mouth ulcers", "url": "https://www.nhs.uk/conditions/mouth-ulcers/", "publisher": "NHS"}
+      ]
+    }
+  ],
+  "sources": [
+    {"id": "icmr-nin-dgi-2024", "title": "Dietary Guidelines for Indians 2024 (full PDF)", "publisher": "ICMR-National Institute of Nutrition", "url": "https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI_2024.pdf", "year": "2024", "kind": "guideline"},
+    {"id": "icmr-nin-dgi-2024-site", "title": "Dietary Guidelines for Indians 2024 (official page)", "publisher": "ICMR-National Institute of Nutrition", "url": "https://www.nin.res.in/dietaryguidelines/", "year": "2024", "kind": "guideline"},
+    {"id": "icmr-nin-rda-2020", "title": "Nutrient Requirements for Indians - RDA and EAR (full report page)", "publisher": "ICMR-National Institute of Nutrition", "url": "https://www.nin.res.in/RDA_Full_Report_2024.html", "year": "2020", "kind": "guideline", "note": "The page is hosted on a 2024-dated URL but presents the 'RDA and EAR - 2020' values."},
+    {"id": "icmr-nin-rda-2020-brief", "title": "Nutrient Requirements for Indians 2020 - brief note (PDF)", "publisher": "ICMR-National Institute of Nutrition", "url": "https://www.nin.res.in/rdabook/brief_note.pdf", "year": "2020", "kind": "guideline"},
+    {"id": "icmr-nin-rda-2020-short", "title": "Nutrient Requirements for Indians - short report page", "publisher": "ICMR-National Institute of Nutrition", "url": "https://www.nin.res.in/RDA_short_Report_2024.html", "year": "2020", "kind": "guideline"},
+    {"id": "ifct-2017", "title": "Indian Food Composition Tables 2017 (IFCT 2017, full PDF)", "publisher": "ICMR-National Institute of Nutrition", "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf", "year": "2017", "kind": "composition-table"},
+    {"id": "ifct-2017-page", "title": "Indian Food Composition Tables 2017 (IFCT concise page)", "publisher": "ICMR-National Institute of Nutrition", "url": "https://www.nin.res.in/IFCT_concisecopy.html", "year": "2017", "kind": "composition-table"},
+    {"id": "usda-fooddata-central", "title": "FoodData Central", "publisher": "USDA", "url": "https://fdc.nal.usda.gov/", "year": null, "kind": "composition-table"},
+    {"id": "who-healthy-diet", "title": "Healthy diet - fact sheet", "publisher": "WHO", "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet", "year": null, "kind": "factsheet"},
+    {"id": "who-diarrhoeal-disease", "title": "Diarrhoeal disease - fact sheet (ORS and zinc)", "publisher": "WHO", "url": "https://www.who.int/news-room/fact-sheets/detail/diarrhoeal-disease", "year": null, "kind": "factsheet"},
+    {"id": "who-physical-activity", "title": "Physical activity - fact sheet", "publisher": "WHO", "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity", "year": null, "kind": "factsheet"},
+    {"id": "who-dengue", "title": "Dengue - fact sheet (avoid aspirin and ibuprofen; paracetamol for pain)", "publisher": "WHO", "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue", "year": "2025", "kind": "factsheet"},
+    {"id": "ods-magnesium", "title": "Magnesium - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/Magnesium-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-iron", "title": "Iron - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/Iron-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-vitamin-c", "title": "Vitamin C - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-vitamin-d", "title": "Vitamin D - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-zinc", "title": "Zinc - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/Zinc-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-vitamin-b12", "title": "Vitamin B12 - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-calcium", "title": "Calcium - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-potassium", "title": "Potassium - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/Potassium-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-folate", "title": "Folate - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/Folate-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-omega-3", "title": "Omega-3 Fatty Acids - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-vitamin-a", "title": "Vitamin A - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/VitaminA-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-iodine", "title": "Iodine - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/Iodine-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-vitamin-e", "title": "Vitamin E - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/VitaminE-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "ods-vitamin-k", "title": "Vitamin K - Fact Sheet for Consumers", "publisher": "NIH Office of Dietary Supplements", "url": "https://ods.od.nih.gov/factsheets/VitaminK-Consumer/", "year": null, "kind": "factsheet"},
+    {"id": "nhs-headaches", "title": "Headaches", "publisher": "NHS", "url": "https://www.nhs.uk/symptoms/headaches/", "year": "2024", "kind": "condition-guide"},
+    {"id": "nhs-diarrhoea-vomiting", "title": "Diarrhoea and vomiting", "publisher": "NHS", "url": "https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/", "year": "2023", "kind": "condition-guide"},
+    {"id": "nhs-constipation", "title": "Constipation", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/constipation/", "year": "2023", "kind": "condition-guide"},
+    {"id": "nhs-insomnia", "title": "Insomnia", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/insomnia/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-indigestion", "title": "Indigestion", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/indigestion/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-heartburn-reflux", "title": "Heartburn and acid reflux", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-dehydration", "title": "Dehydration", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/dehydration/", "year": "2026", "kind": "condition-guide"},
+    {"id": "nhs-period-pain", "title": "Period pain", "publisher": "NHS", "url": "https://www.nhs.uk/symptoms/period-pain/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-common-cold", "title": "Common cold", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/common-cold/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-cough", "title": "Cough", "publisher": "NHS", "url": "https://www.nhs.uk/symptoms/cough/", "year": "2023", "kind": "condition-guide"},
+    {"id": "nhs-sore-throat", "title": "Sore throat", "publisher": "NHS", "url": "https://www.nhs.uk/symptoms/sore-throat/", "year": "2024", "kind": "condition-guide"},
+    {"id": "nhs-flatulence", "title": "Flatulence", "publisher": "NHS", "url": "https://www.nhs.uk/symptoms/flatulence/", "year": "2026", "kind": "condition-guide"},
+    {"id": "nhs-bloating", "title": "Bloating", "publisher": "NHS", "url": "https://www.nhs.uk/symptoms/bloating/", "year": "2026", "kind": "condition-guide"},
+    {"id": "nhs-leg-cramps", "title": "Leg cramps", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/leg-cramps/", "year": "2023", "kind": "condition-guide"},
+    {"id": "nhs-hay-fever", "title": "Hay fever", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/hay-fever/", "year": "2024", "kind": "condition-guide"},
+    {"id": "nhs-fever-adults", "title": "High temperature (fever) in adults", "publisher": "NHS", "url": "https://www.nhs.uk/symptoms/fever-in-adults/", "year": "2026", "kind": "condition-guide"},
+    {"id": "nhs-mouth-ulcers", "title": "Mouth ulcers", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/mouth-ulcers/", "year": "2024", "kind": "condition-guide"},
+    {"id": "nhs-nausea", "title": "Feeling sick (nausea)", "publisher": "NHS", "url": "https://www.nhs.uk/symptoms/feeling-sick-nausea/", "year": "2023", "kind": "condition-guide"},
+    {"id": "nhs-allergies", "title": "Allergies", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/allergies/", "year": "2026", "kind": "condition-guide"},
+    {"id": "nhs-food-poisoning", "title": "Food poisoning", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/food-poisoning/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-migraine", "title": "Migraine", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/migraine/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-anaphylaxis", "title": "Anaphylaxis", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/anaphylaxis/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-alcohol-use-disorder", "title": "Alcohol-use disorder", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/alcohol-use-disorder/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-alcohol-risks", "title": "The risks of drinking too much", "publisher": "NHS", "url": "https://www.nhs.uk/live-well/alcohol-advice/the-risks-of-drinking-too-much/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-exercise-benefits", "title": "Exercise health benefits", "publisher": "NHS", "url": "https://www.nhs.uk/live-well/exercise/exercise-health-benefits/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-balanced-diet", "title": "A balanced diet", "publisher": "NHS", "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eating-a-balanced-diet/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-eight-tips", "title": "8 tips for healthy eating", "publisher": "NHS", "url": "https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/eight-tips-for-healthy-eating/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-water-drinks", "title": "Water, drinks and hydration", "publisher": "NHS", "url": "https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/water-drinks-nutrition/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-starchy-foods", "title": "Starchy foods and carbohydrates", "publisher": "NHS", "url": "https://www.nhs.uk/live-well/eat-well/food-types/starchy-foods-and-carbohydrates/", "year": null, "kind": "condition-guide"},
+    {"id": "nhs-vitamin-c", "title": "Vitamin C", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-c/", "year": "2020", "kind": "factsheet"},
+    {"id": "nhs-calcium", "title": "Calcium", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/calcium/", "year": "2020", "kind": "factsheet"},
+    {"id": "nhs-vitamin-b", "title": "Vitamin B", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-b/", "year": null, "kind": "factsheet"},
+    {"id": "nhs-vitamin-d", "title": "Vitamin D", "publisher": "NHS", "url": "https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/", "year": null, "kind": "factsheet"},
+    {"id": "nhs-paracetamol-adults", "title": "Paracetamol for adults", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/", "year": "2026", "kind": "medicine-guide"},
+    {"id": "nhs-paracetamol-children", "title": "Paracetamol for children (Calpol)", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/paracetamol-for-children/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-ibuprofen-adults", "title": "Ibuprofen for adults", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/ibuprofen-for-adults/", "year": "2025", "kind": "medicine-guide"},
+    {"id": "nhs-aspirin", "title": "Aspirin for pain relief", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/aspirin/", "year": "2026", "kind": "medicine-guide"},
+    {"id": "nhs-cetirizine", "title": "Cetirizine", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/cetirizine/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-cetirizine-who", "title": "Who can and cannot take cetirizine", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/cetirizine/who-can-and-cannot-take-cetirizine/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-fexofenadine", "title": "Fexofenadine", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/fexofenadine/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-fexofenadine-who", "title": "Who can and cannot take fexofenadine", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/fexofenadine/who-can-and-cannot-take-fexofenadine/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-loperamide", "title": "Loperamide", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/loperamide/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-loperamide-who", "title": "Who can and cannot take loperamide", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/loperamide/who-can-and-cannot-take-loperamide/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-bisacodyl", "title": "Bisacodyl", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/bisacodyl/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-bisacodyl-who", "title": "Who can and cannot take bisacodyl", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/bisacodyl/who-can-and-cannot-take-bisacodyl/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-fybogel-ispaghula", "title": "Fybogel (ispaghula husk)", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-fybogel-who", "title": "Who can and cannot take Fybogel (ispaghula husk)", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/fybogel-ispaghula-husk/who-can-and-cannot-take-fybogel/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-antacids", "title": "Antacids", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/antacids/", "year": "2023", "kind": "medicine-guide"},
+    {"id": "nhs-chlorphenamine", "title": "Chlorphenamine (including Piriton)", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/chlorphenamine-including-piriton/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-chlorphenamine-who", "title": "Who can and cannot take chlorphenamine", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/chlorphenamine-including-piriton/who-can-and-cannot-take-chlorphenamine/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-diphenhydramine", "title": "Diphenhydramine", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/diphenhydramine/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-diphenhydramine-who", "title": "Who can and cannot take diphenhydramine", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/diphenhydramine/who-can-and-cannot-take-diphenhydramine/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-decongestants", "title": "Decongestants", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/decongestants/", "year": "2026", "kind": "medicine-guide"},
+    {"id": "nhs-pseudoephedrine", "title": "Pseudoephedrine", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/pseudoephedrine/", "year": null, "kind": "medicine-guide"},
+    {"id": "nhs-diclofenac", "title": "Diclofenac", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/diclofenac/", "year": "2024", "kind": "medicine-guide"},
+    {"id": "nhs-diclofenac-who", "title": "Who can and cannot take or use diclofenac", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/diclofenac/who-can-and-cannot-take-or-use-diclofenac/", "year": "2024", "kind": "medicine-guide"},
+    {"id": "nhs-diclofenac-how", "title": "How and when to take or use diclofenac", "publisher": "NHS", "url": "https://www.nhs.uk/medicines/diclofenac/how-and-when-to-take-or-use-diclofenac/", "year": "2024", "kind": "medicine-guide"},
+    {"id": "medlineplus-dehydration", "title": "Dehydration", "publisher": "MedlinePlus", "url": "https://medlineplus.gov/dehydration.html", "year": null, "kind": "condition-guide"},
+    {"id": "medlineplus-diarrhea", "title": "Diarrhea", "publisher": "MedlinePlus", "url": "https://medlineplus.gov/diarrhea.html", "year": null, "kind": "condition-guide"},
+    {"id": "wikipedia-oral-rehydration-therapy", "title": "Oral rehydration therapy", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Oral_rehydration_therapy", "year": null, "kind": "factsheet"},
+    {"id": "wikipedia-112-emergency-number", "title": "112 (emergency telephone number) - includes India's single emergency number", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)", "year": null, "kind": "helpline", "note": "Explains that India's 112 is the single pan-country emergency number integrating the earlier 100/101/102/108 and other lines."},
+    {"id": "india-112-erss", "title": "112 India - Emergency Response Support System (ERSS) portal", "publisher": "Government of India (ERSS / C-DAC)", "url": "https://112.gov.in/", "year": null, "kind": "helpline", "note": "Official ERSS portal for the national emergency number 112. The site is a JavaScript app and may need a browser; some older systems fail its TLS certificate check."},
+    {"id": "telemanas-14416", "title": "Tele-MANAS - National Tele Mental Health Programme (helpline 14416)", "publisher": "Ministry of Health and Family Welfare, Government of India", "url": "https://telemanas.mohfw.gov.in/", "year": null, "kind": "helpline", "note": "Official Tele-MANAS site; the toll-free number 14416 (also shown as 1-800-891-4416) appears in the site's own script text. The page is a JavaScript app."}
+  ],
+  "concernNotes": [
+    {
+      "concernId": "headache",
+      "notes": [
+        {"text": "Drink enough water and do not skip meals - NHS lists these as simple things that can help ease or prevent headaches.", "sourceId": "nhs-headaches"},
+        {"text": "Taking painkillers too often can itself cause headaches; avoid using them on most days without medical advice.", "sourceId": "nhs-headaches"},
+        {"text": "Keep a headache diary of foods, drinks, sleep and stress to spot triggers; alcohol is a common trigger to cut down.", "sourceId": "nhs-headaches"},
+        {"text": "A good general guide is about 6-8 cups or glasses of fluid a day (more in hot weather or with activity); pale-yellow urine suggests you are well hydrated.", "sourceId": "nhs-water-drinks"}
+      ],
+      "seekCareIf": [
+        {"text": "A sudden, extremely painful headache that comes on like a thunderclap - get urgent medical help.", "sourceId": "nhs-headaches"},
+        {"text": "Headache with a stiff neck, high fever, or a rash that does not fade when a glass is pressed on it.", "sourceId": "nhs-headaches"},
+        {"text": "Headache with confusion, drowsiness, difficulty speaking, weakness or numbness, vision problems, or a seizure.", "sourceId": "nhs-headaches"},
+        {"text": "Headache after a head injury, or a headache that is worse when coughing, bending or exercising, or comes with vomiting.", "sourceId": "nhs-headaches"},
+        {"text": "Headaches that keep coming back or are getting worse despite simple measures - see a doctor.", "sourceId": "nhs-headaches"}
+      ]
+    },
+    {
+      "concernId": "loose-motions",
+      "notes": [
+        {"text": "Replace lost fluid first: take small, frequent sips of water or oral rehydration solution (ORS); WHO recommends ORS made from clean water, sugar and salt as the standard treatment.", "sourceId": "who-diarrhoeal-disease"},
+        {"text": "Eat when you feel able; plain, easy foods are fine. NHS suggests avoiding fatty or spicy foods and avoiding fruit juice and fizzy drinks while you have diarrhoea.", "sourceId": "nhs-diarrhoea-vomiting"},
+        {"text": "ICMR-NIN guidance for childhood diarrhoea: correct fluid loss promptly with ORS and keep feeding, using soft, calorie-rich semi-solid foods; curd or yogurt can be used if milk is not tolerated.", "sourceId": "icmr-nin-dgi-2024"},
+        {"text": "For children, WHO recommends a 10-14 day course of zinc alongside ORS, which shortens the illness - ask a doctor or pharmacist for the right product.", "sourceId": "who-diarrhoeal-disease"}
+      ],
+      "seekCareIf": [
+        {"text": "Blood in the stool (bloody diarrhoea).", "sourceId": "nhs-diarrhoea-vomiting"},
+        {"text": "Diarrhoea lasting more than 7 days, or vomiting lasting more than 2 days.", "sourceId": "nhs-diarrhoea-vomiting"},
+        {"text": "You cannot keep fluids down, or signs of dehydration (very dark urine, dizziness, extreme tiredness, confusion) continue despite ORS.", "sourceId": "nhs-diarrhoea-vomiting"},
+        {"text": "A baby under 12 months, or a child under 5 who shows dehydration signs, needs medical care promptly.", "sourceId": "nhs-diarrhoea-vomiting"},
+        {"text": "Vomiting blood, vomit that looks like coffee grounds, or green vomit.", "sourceId": "nhs-diarrhoea-vomiting"}
+      ]
+    },
+    {
+      "concernId": "bloating-gas",
+      "notes": [
+        {"text": "Eating smaller, more frequent meals, eating slowly and chewing with your mouth closed can reduce swallowed air and gas.", "sourceId": "nhs-flatulence"},
+        {"text": "Common gas-forming foods include cabbage, broccoli, cauliflower, sprouts, pulses (beans and lentils), onions, dried fruit, sorbitol-sweetened products and fizzy drinks - reduce one at a time to see what affects you.", "sourceId": "nhs-flatulence"},
+        {"text": "Regular physical activity and peppermint tea may help; if bloating comes with constipation, soluble fibre such as oats or linseed may help.", "sourceId": "nhs-bloating"},
+        {"text": "A pharmacist can suggest treatments such as simeticone-containing products if gas is bothersome.", "sourceId": "nhs-flatulence"}
+      ],
+      "seekCareIf": [
+        {"text": "Bloating that is regular or does not go away.", "sourceId": "nhs-bloating"},
+        {"text": "Bloating with unexplained weight loss, blood in your poo, or vomiting.", "sourceId": "nhs-bloating"},
+        {"text": "Bloating with ongoing diarrhoea or constipation, stomach ache, or a fever.", "sourceId": "nhs-bloating"},
+        {"text": "A lump in your tummy, or you cannot pee, poo or pass wind - get medical help urgently.", "sourceId": "nhs-bloating"}
+      ]
+    },
+    {
+      "concernId": "dehydration",
+      "notes": [
+        {"text": "Sip water regularly; NHS suggests avoiding caffeine and alcohol when you are dehydrated, as they can make it worse.", "sourceId": "nhs-dehydration"},
+        {"text": "A general guide is about 6-8 cups or glasses of fluid a day, more in hot weather, with exercise or when ill; pale-yellow urine is a good sign.", "sourceId": "nhs-water-drinks"},
+        {"text": "After vomiting or diarrhoea, oral rehydration salts (ORS) replace both water and salts - a pharmacist can supply them.", "sourceId": "nhs-dehydration"},
+        {"text": "Limit fruit juice (NHS suggests no more than 150 ml a day) and sugary or energy drinks; water is the best everyday choice.", "sourceId": "nhs-water-drinks"}
+      ],
+      "seekCareIf": [
+        {"text": "Dizziness or feeling faint when you stand that does not go away, or unusual tiredness.", "sourceId": "nhs-dehydration"},
+        {"text": "Dark urine, or passing very little urine.", "sourceId": "nhs-dehydration"},
+        {"text": "Fast breathing or a fast heartbeat.", "sourceId": "nhs-dehydration"},
+        {"text": "Confusion, being very hard to wake, or pale, blue or cold skin - get emergency help.", "sourceId": "nhs-dehydration"},
+        {"text": "Babies with a sunken soft spot on the head (fontanelle) need medical help promptly.", "sourceId": "nhs-dehydration"}
+      ]
+    },
+    {
+      "concernId": "muscle-cramps",
+      "notes": [
+        {"text": "For a cramp, stretch and gently massage the muscle; standing on the affected leg can help.", "sourceId": "nhs-leg-cramps"},
+        {"text": "Dehydration and exercising in the heat can bring on cramps - keep fluids up before, during and after activity.", "sourceId": "nhs-leg-cramps"},
+        {"text": "Some medicines (for example statins and diuretics) can cause cramps - talk to your doctor instead of stopping them yourself.", "sourceId": "nhs-leg-cramps"}
+      ],
+      "seekCareIf": [
+        {"text": "Cramps that regularly disturb your sleep.", "sourceId": "nhs-leg-cramps"},
+        {"text": "Cramps with numbness, swelling or skin changes in the leg.", "sourceId": "nhs-leg-cramps"},
+        {"text": "A cramp that lasts longer than about 10 minutes.", "sourceId": "nhs-leg-cramps"}
+      ]
+    },
+    {
+      "concernId": "nausea",
+      "notes": [
+        {"text": "Get fresh air, take small cold sips of water, and try ginger or peppermint tea or plain ginger biscuits.", "sourceId": "nhs-nausea"},
+        {"text": "Eat smaller, more frequent meals and avoid strong smells and fried or greasy foods.", "sourceId": "nhs-nausea"},
+        {"text": "If you are vomiting too, take small sips of fluid often so you do not become dehydrated; ORS can help.", "sourceId": "nhs-diarrhoea-vomiting"}
+      ],
+      "seekCareIf": [
+        {"text": "Nausea that lasts more than a few days or keeps coming back.", "sourceId": "nhs-nausea"},
+        {"text": "Nausea with chest pain, pain spreading to the arm or jaw, or breathlessness - treat as an emergency.", "sourceId": "nhs-nausea"},
+        {"text": "You cannot keep any fluids down, or you are vomiting blood or coffee-ground-like vomit.", "sourceId": "nhs-diarrhoea-vomiting"},
+        {"text": "Signs of dehydration such as very dark urine, dizziness or confusion.", "sourceId": "nhs-dehydration"}
+      ]
+    },
+    {
+      "concernId": "sore-throat",
+      "notes": [
+        {"text": "Gargle with warm salty water (about half a teaspoon of salt in a glass) - not suitable for children.", "sourceId": "nhs-sore-throat"},
+        {"text": "Drink plenty of water, choose cool or soft foods if swallowing hurts, and avoid smoke.", "sourceId": "nhs-sore-throat"},
+        {"text": "Medicated lozenges may soothe the throat; a hot lemon and honey drink is a traditional remedy, though NHS notes evidence is limited (no honey for babies under 1 year).", "sourceId": "nhs-cough"}
+      ],
+      "seekCareIf": [
+        {"text": "No improvement after about a week.", "sourceId": "nhs-sore-throat"},
+        {"text": "Difficulty breathing or swallowing, or drooling - get urgent help.", "sourceId": "nhs-sore-throat"},
+        {"text": "A very high temperature, or you are shivering and feel very unwell.", "sourceId": "nhs-sore-throat"},
+        {"text": "A lump in the mouth or neck, or a mouth ulcer lasting over 3 weeks.", "sourceId": "nhs-sore-throat"},
+        {"text": "Signs of dehydration, or a weakened immune system (for example diabetes).", "sourceId": "nhs-sore-throat"}
+      ]
+    },
+    {
+      "concernId": "fever-recovery",
+      "notes": [
+        {"text": "Rest and drink plenty of fluids until your urine is a light yellow colour; paracetamol or ibuprofen can be used if you are uncomfortable (check you are not doubling up on paracetamol in cold/flu products).", "sourceId": "nhs-fever-adults"},
+        {"text": "In dengue-prone areas, WHO advises rest, plenty of liquids, paracetamol for pain, and avoiding aspirin and ibuprofen (which can increase bleeding risk) - see a doctor to find the cause of a fever.", "sourceId": "who-dengue"},
+        {"text": "Eat small, light meals when your appetite returns; a balanced diet supports recovery after illness.", "sourceId": "nhs-balanced-diet"}
+      ],
+      "seekCareIf": [
+        {"text": "A fever that is not improving or is getting worse (this guidance is for adults; children need child-specific advice).", "sourceId": "nhs-fever-adults"},
+        {"text": "Severe stomach pain, persistent vomiting, bleeding from gums or nose, or blood in vomit or stool - possible severe dengue; seek care immediately.", "sourceId": "who-dengue"},
+        {"text": "Fast breathing, pale and cold skin, restlessness or extreme weakness as the fever settles.", "sourceId": "who-dengue"},
+        {"text": "Signs of dehydration such as dark urine, dizziness or confusion.", "sourceId": "nhs-dehydration"}
+      ]
+    },
+    {
+      "concernId": "mouth-ulcers",
+      "notes": [
+        {"text": "While an ulcer heals, avoid spicy, salty, acidic or rough foods and hot or acidic drinks that sting.", "sourceId": "nhs-mouth-ulcers"},
+        {"text": "Use a soft toothbrush, consider a toothpaste without sodium lauryl sulfate (SLS), and rinse gently with warm salt water.", "sourceId": "nhs-mouth-ulcers"},
+        {"text": "Keep eating a balanced diet and get regular dental check-ups; NHS notes some ulcers are linked to low iron, zinc, folic acid, vitamin B or vitamin D, so ask a doctor before self-treating with supplements.", "sourceId": "nhs-mouth-ulcers"}
+      ],
+      "seekCareIf": [
+        {"text": "An ulcer that lasts more than 3 weeks.", "sourceId": "nhs-mouth-ulcers"},
+        {"text": "An ulcer that looks different from previous ones (bigger than usual or near the back of the throat), or one that bleeds or becomes more painful and red (possible infection).", "sourceId": "nhs-mouth-ulcers"},
+        {"text": "Ulcers elsewhere on the body (skin or genitals), or painful, red or swollen joints.", "sourceId": "nhs-mouth-ulcers"}
+      ]
+    },
+    {
+      "concernId": "pre-workout",
+      "notes": [
+        {"text": "Start well hydrated and sip water before and during exercise; you need more fluid in hot weather and when you are active.", "sourceId": "nhs-water-drinks"},
+        {"text": "Starchy foods (rice, roti, oats, potatoes, bananas) are a main energy source for the body - a light snack or meal containing them a while before exercise is a sensible choice.", "sourceId": "nhs-starchy-foods"},
+        {"text": "ICMR-NIN advises limiting sugary drinks, including soda, packaged fruit juices and energy drinks, and choosing water or unsweetened drinks instead.", "sourceId": "icmr-nin-dgi-2024"}
+      ],
+      "seekCareIf": [
+        {"text": "Chest pain, pain spreading to the arm or jaw, or severe breathlessness during exercise - stop and get emergency help.", "sourceId": "nhs-nausea"},
+        {"text": "Dizziness, fast heartbeat or confusion during exercise, which can be signs of dehydration.", "sourceId": "nhs-dehydration"},
+        {"text": "If you have a heart, lung or other long-term condition and are starting a new exercise routine, check with a doctor first.", "sourceId": "nhs-exercise-benefits"}
+      ]
+    },
+    {
+      "concernId": "post-workout",
+      "notes": [
+        {"text": "Water is the best drink after sweating; replace fluid lost, and take extra if it was hot or the session was long.", "sourceId": "nhs-water-drinks"},
+        {"text": "ICMR-NIN advises building muscle with a balanced diet and regular meals rather than protein supplements; intake above about 1.6 g of protein per kg of body weight per day gives no extra gain in resistance training.", "sourceId": "icmr-nin-dgi-2024"},
+        {"text": "Include starchy foods with your meal after exercise to restore energy, alongside protein foods such as dal, curd, eggs, fish or paneer.", "sourceId": "nhs-balanced-diet"},
+        {"text": "Muscle cramps after exercise can relate to dehydration or exercising in the heat; stretch gently and drink fluids.", "sourceId": "nhs-leg-cramps"}
+      ],
+      "seekCareIf": [
+        {"text": "Chest pain, pain spreading to the arm or jaw, or breathlessness - treat as an emergency.", "sourceId": "nhs-nausea"},
+        {"text": "Dizziness that does not settle, very dark urine or passing very little urine after exercise (possible dehydration).", "sourceId": "nhs-dehydration"},
+        {"text": "A muscle cramp that lasts longer than about 10 minutes, or cramps with numbness or swelling.", "sourceId": "nhs-leg-cramps"}
+      ]
+    },
+    {
+      "concernId": "hangover",
+      "notes": [
+        {"text": "No food or drink can reliably cure a hangover, and NHS says there is no completely safe level of drinking; its low-risk guidance is not to drink more than 14 units a week.", "sourceId": "nhs-alcohol-risks"},
+        {"text": "Alcohol and caffeine can add to dehydration - sip water through the day and replace fluids with ORS if you have been vomiting.", "sourceId": "nhs-dehydration"},
+        {"text": "If you feel sick, try small bland meals, cold sips, and ginger or peppermint tea.", "sourceId": "nhs-nausea"},
+        {"text": "Be careful with painkillers: NHS says paracetamol is not suitable if you binge drink or are alcohol dependent, and that too many painkillers can themselves cause headaches.", "sourceId": "nhs-paracetamol-adults"}
+      ],
+      "seekCareIf": [
+        {"text": "Vomiting that will not stop, vomiting blood, or you cannot keep fluids down.", "sourceId": "nhs-diarrhoea-vomiting"},
+        {"text": "Confusion, being very hard to wake, or pale, blue or cold skin - get emergency help.", "sourceId": "nhs-dehydration"},
+        {"text": "Chest pain or difficulty breathing.", "sourceId": "nhs-nausea"},
+        {"text": "You are worried about your drinking, or get withdrawal symptoms (anxiety, sweating, shaking, vomiting) when you cut down - do not stop suddenly if you may be dependent; see a doctor.", "sourceId": "nhs-alcohol-use-disorder"},
+        {"text": "If heavy drinking is linked with low mood or thoughts of self-harm, call a helpline such as Tele-MANAS (14416) or the emergency number 112.", "sourceId": "telemanas-14416"}
+      ]
+    },
+    {
+      "concernId": "allergy",
+      "notes": [
+        {"text": "A pharmacist can suggest antihistamine tablets (some cause drowsiness - ask about non-drowsy options) or steroid nasal sprays for hay fever and similar allergies.", "sourceId": "nhs-hay-fever"},
+        {"text": "To reduce pollen and dust exposure, shower and change clothes after being outdoors, keep windows shut at high-pollen times, and damp-dust surfaces.", "sourceId": "nhs-hay-fever"},
+        {"text": "Avoid the thing you are allergic to whenever possible; if you think you or your child may have an allergy (including a food allergy), see a doctor for testing rather than cutting out foods without advice.", "sourceId": "nhs-allergies"}
+      ],
+      "seekCareIf": [
+        {"text": "Swelling of the lips, mouth, tongue or throat, or a tight throat or trouble swallowing - emergency (call 112).", "sourceId": "nhs-allergies"},
+        {"text": "Breathing very fast, struggling to breathe, or wheezing badly.", "sourceId": "nhs-allergies"},
+        {"text": "Blue, grey or pale skin, sudden confusion, drowsiness or dizziness, or fainting.", "sourceId": "nhs-allergies"},
+        {"text": "Hay fever symptoms that are getting worse or do not improve after pharmacy medicines - see a doctor.", "sourceId": "nhs-hay-fever"}
+      ]
+    }
+  ]
+}

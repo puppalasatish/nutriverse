@@ -1,0 +1,17 @@
+node_modules
+dist
+dev-dist
+coverage
+*.local
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+/source/*.pptx
+.DS_Store
+Thumbs.db
+test-results
+playwright-report
+qa-screens
+/data-src/composition/raw/
+/data-src/composition/.cache/
