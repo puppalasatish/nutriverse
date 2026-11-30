@@ -233,6 +233,8 @@ data-src/          extracted deck, curation sources, research JSON
 
 `npm run build` produces a fully static `dist/` folder. It works on any static host (GitHub Pages, Netlify, Azure Static Web Apps, S3) because the base path is relative by default. To use Jev in production, deploy on a host that runs the `api/` function and set `TYPESAFE_API_KEY` there.
 
+**Live site:** https://puppalasatish.github.io/nutriverse/ — every push to `main` is built and published by [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) (GitHub Pages, source "GitHub Actions"). GitHub Pages is static-only, so Jev shows as unavailable there.
+
 ## Testing
 
 Tests use Vitest, Testing Library and jsdom. They cover:
